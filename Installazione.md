@@ -2,7 +2,8 @@ Installare Janox
 ----------------
 
 Janox è una libreria PHP pensata per servire applicazioni eseguite in un
-WEB Server, uno qualunque dei molti supportati da PHP.
+WEB Server, uno qualunque dei molti supportati da 
+[PHP](http://php.net/manual/it/install.php).
 
 Per poter eseguire le applicazioni Janox sarà necessario provvedere un
 virtual-host per la runtime, più un virtual-host per ogni applicazione
