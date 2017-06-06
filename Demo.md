@@ -4,7 +4,7 @@ Eseguire l'applicazione Demo
 L'applicazione Demo è presente nel pacchetto Janox in
 [download](www.janox.it/download) nella sotto-directory `janox/demo`.
 
-Per eseguire l'applicazione Demo mappare in virtual-host sul WEB Server
+Per eseguire l'applicazione Demo mappare come alias sul WEB Server
 sia la WEB root della runtime `janox/jxrnt/htdocs` sia la WEB root
 dell'applicazione `janox/demo/htdocs`, come indicato nella pagina di
 [installazione](Installazione) di Janox.
