@@ -1,5 +1,5 @@
-Welcome to the Janox wiki!
---------------------------
+Welcome to the Janox wiki
+-------------------------
 
 Here you can find documentations and topics articles.
 
