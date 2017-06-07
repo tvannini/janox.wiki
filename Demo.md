@@ -16,5 +16,6 @@ login di Janox, come descritto nella documentazione di [login](Login) di
 Janox.
 
 Per una esecuzione semplice dell'applicazione Demo vedere la
-documentazione relativa a [Janox Mini WEB Server](JXServer).
+documentazione relativa a 
+[Janox Mini WEB Server](JXServer#esecuzione-dellapplicazione-demo).
 
