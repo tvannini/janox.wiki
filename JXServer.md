@@ -44,8 +44,8 @@ jxserver.php <command>`.
 
 I comandi accettati sono:
 
- * `start` (o nessun comando): avvia il server e ritorna le
-   impostazioni correnti;
+ * `start` (o nessun comando): avvia il server e ritorna le impostazioni
+   correnti;
 
  * `stop`: arresta il server;
 
@@ -61,53 +61,61 @@ dalle impostazioni di configurazione, come descritto più sotto.
 Janox Mini WEB Server prevede alcuni parametri di configurazione che
 possono essere impostati direttamente nello script `janox/jxserver.php`.
 
-I parametri dello script sono variabili che possono essere impostate 
-con la sintassi standard PHP. I parametri sono:
+I parametri dello script sono variabili che possono essere impostate con
+la sintassi standard PHP. I parametri sono:
 
- * `$jxrnt_path`: È una stringa che indica la directory dove trovare la runtime
-   Janox, cioè la directory che contiene il file `jxrnt.php`. In una Installazione
-   standard il path è `janox/jxrnt/`. In una struttura standard della directory 
-   Janox non è necessario impostare questo parametro perché il suo corretto valore 
-   viene derivato dalla posizione dello script `jxserver.php` stesso.
+ * `$jxrnt_path`: È una stringa che indica la directory dove trovare la
+   runtime Janox, cioè la directory che contiene il file `jxrnt.php`. In
+   una Installazione standard il path è `janox/jxrnt/`. In una struttura
+   standard della directory Janox non è necessario impostare questo
+   parametro perché il suo corretto valore viene derivato dalla
+   posizione dello script `jxserver.php` stesso.
 
- * `$apps`: È un array che contiene l'elenco delle applicazioni servite da Janox 
-   Mini WEB Server. Per aggiungere un'applicazione all'elenco basta inserire un
-   nuovo elemento nell'array, nella forma: `'app-name' => 'path/to/app/htdocs/'`.
-   Di default il parametro è preimpostato per servire l'applicazione Demo.
+ * `$apps`: È un array che contiene l'elenco delle applicazioni servite
+   da Janox Mini WEB Server. Per aggiungere un'applicazione all'elenco
+   basta inserire un nuovo elemento nell'array, nella forma: `'app-name'
+   => 'path/to/app/htdocs/'`. Di default il parametro è preimpostato per
+   servire l'applicazione Demo.
 
- * `$port`: È il numero della porta su cui risponderà Janox Mini WEB Server, 
-   nell'URL `http://localhost:<port>/`. Di default la porta è impostata a `8333`.
+ * `$port`: È il numero della porta su cui risponderà Janox Mini WEB
+   Server, nell'URL `http://localhost:<port>/`. Di default la porta è
+   impostata a `8333`.
 
 
 ### Esecuzione dell'applicazione Demo
 
-Di default Janox Mini WEB Server è parametrizzato per l'esecuzione dell'applicazione
-Demo dalla struttura standard della cartella Janox.
+Di default Janox Mini WEB Server è parametrizzato per l'esecuzione
+dell'applicazione Demo dalla struttura standard della cartella Janox.
 
-Eseguendo `php jxserver.php` o `php jxserver.php start` con i parametri di default
-Janox Mini WEB Server risponderà sui seguenti indirizzi:
+Eseguendo `php jxserver.php` o `php jxserver.php start` con i parametri
+di default Janox Mini WEB Server risponderà sui seguenti indirizzi:
 
- * `http://localhost:8333`: Alias di default della runtime Janox. A questo indirizzo
-   risponderà la pagina principale di login Janox (Vedi l'argomento [login](login)).
- 
- * `http://localhost:8333/janox`: Alias delle risorse della runtime Janox (JS, CSS, 
-   immagini, ecc...), al quale verranno richieste dalle applicazioni in esecuzione.
+ * `http://localhost:8333`: Alias di default della runtime Janox. A
+   questo indirizzo risponderà la pagina principale di login Janox (Vedi
+   l'argomento [login](login)).
 
- * `http://localhost:8333/jxdemo`: Alias dell'applicazione Demo. Il login potrà essere
-   effettuato a questo indirizzo tramite l'URL `http://localhost:8333/jxdemo/jxdemo.php?user` 
-   o tramite la pagina di login della runtime all'indirizzo `http://localhost:8333`
-   (vedi l'argomento [login](login)).
+ * `http://localhost:8333/janox`: Alias delle risorse della runtime
+   Janox (JS, CSS, immagini, ecc...), al quale verranno richieste dalle
+   applicazioni in esecuzione.
 
-Quindi per eseguire l'applicazione Demo tramite Janox Mini WEB Server seguire questi passi:
+ * `http://localhost:8333/jxdemo`: Alias dell'applicazione Demo. Il
+   login potrà essere effettuato a questo indirizzo tramite l'URL
+   `http://localhost:8333/jxdemo/jxdemo.php?user` o tramite la pagina di
+   login della runtime all'indirizzo `http://localhost:8333` (vedi
+   l'argomento [login](login)).
 
- 1. eseguire, dalla riga di comando, `php jxserver.php`, con i path necessari per l'eseguibile 
-    PHP e per lo script del server Janox;
+Quindi per eseguire l'applicazione Demo tramite Janox Mini WEB Server
+seguire questi passi:
+
+ 1. eseguire, dalla riga di comando, `php jxserver.php`, con i path
+    necessari per l'eseguibile PHP e per lo script del server Janox;
 
  2. aprire il browser e navigare all'indirizzo `http://localhost:8333/`;
 
  3. registrare l'applicazione Demo con nome ed alias `jxdemo`;
 
- 4. effettuare l'accesso all'applicazione premendo l'apposito bottone "Login".
+ 4. effettuare l'accesso all'applicazione premendo l'apposito bottone
+    "Login".
 
-Per i dettagli sull'applicazione Demo e l'utilizzo dei parametri "User" e "Developer"
-vedi gli argomenti [Demo](demo) e [login](login).
+Per i dettagli sull'applicazione Demo e l'utilizzo dei parametri "User"
+e "Developer" vedi gli argomenti [Demo](demo) e [login](login).
