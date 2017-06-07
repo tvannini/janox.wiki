@@ -62,25 +62,25 @@ Per gli esempi useremo l'applicazione "myapp" mappata sull'alias
 
 Login ad una applicazione senza richiesta di credenziali:
 
-> `<domain>/myapp/myapp.php?user`
+ `<domain>/myapp/myapp.php?user`
 
 Login ad una applicazione con richiesta di credenziali. Con password in
 chiaro:
 
-> `<domain>/myapp/myapp.php?user=myname&password=mysecret`
+ `<domain>/myapp/myapp.php?user=myname&password=mysecret`
 
 o con password in formato MD5:
 
-> `<domain>/myapp/myapp.php?user=myname&password=06c219e5bc8378f3a8a3f83b4b7e4649`
+ `<domain>/myapp/myapp.php?user=myname&password=06c219e5bc8378f3a8a3f83b4b7e4649`
 
 Login ad una applicazione con richiesta di credenziali ed apertura di
 una sessione di sviluppo per il developer autorizzato "supervisor":
 
-> `<domain>/myapp/myapp.php?user=myname&password=06c219e5bc8378f3a8a3f83b4b7e4649&developer=superuser&key=09348c20a019be0318387c08df7a783d`
+ `<domain>/myapp/myapp.php?user=myname&password=06c219e5bc8378f3a8a3f83b4b7e4649&developer=superuser&key=09348c20a019be0318387c08df7a783d`
 
 oppure, se lo sviluppatore non richiede una password:
 
-> `<domain>/myapp/myapp.php?user=myname&password=06c219e5bc8378f3a8a3f83b4b7e4649&developer=superuser`
+ `<domain>/myapp/myapp.php?user=myname&password=06c219e5bc8378f3a8a3f83b4b7e4649&developer=superuser`
 
 
 ### Pagina di login Janox
@@ -113,7 +113,7 @@ Oltre ai parametri descritti sopra sarà possibile indicare queste
 opzioni:
 
  * "Clear password" nella sezione "Credentials": serve a forzare il
-   passaggio in chiaro della password utente.
+   passaggio in chiaro (non MD5) della password utente.
 
  * "DB log" nella sezione "Development": serve ad iniziare una sessione
    di sviluppo con il database tracing delle query attivo.
