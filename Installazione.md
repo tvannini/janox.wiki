@@ -24,3 +24,7 @@ Una volta creati i due alias (e riavviato il WEB Server se necessario)
 aprire il browser e navigare all'indirizzo `<domain>/janox` dove verrà
 mostrata la pagina principale di login.
 
+Per una esecuzione semplice delle applicazioni Janox in contesti non
+dedicati alla produzione (sviluppo, demo, test, ecc...) vedere la
+documentazione relativa a come eseguire applicazioni Janox tramite
+[Janox Mini WEB Server](JXServer).
