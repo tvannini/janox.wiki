@@ -1,12 +1,17 @@
-Welcome to the Janox wiki
--------------------------
+Benvenuto in Janox wiki
+-----------------------
 
-Here you can find documentations and topics articles.
+Qui potrai trovare informazioni ed articoli su funzionalità specifiche
+di Janox.
 
-Most of articles are written in italian, other documentations are
-provided in english.
+Se sei nuovo in Janox puoi iniziare dalla documentazione relativa
+all'[installazione](Installazione) oppure da [come seguire
+l'applicazione Demo](Demo).
 
----
 
-If you are new to Janox you can start from [installation](Installazione)
-documentation or from [how to run Demo application](Demo).
+### Indice
+
+ - [Installazione](Installazione)
+ - [Janox Mini WEB Server](JXServer)
+ - [L'applicazione Demo](Demo)
+ - [Accedere alle applicazioni](Login)
