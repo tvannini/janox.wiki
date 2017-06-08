@@ -14,8 +14,98 @@ passare il parametro `user` (vedi sotto). Senza questo parametro Janox
 tenterà di connettersi ad una sessione applicativa già istanziata e
 validata e, in assenza, ritornerà un "login error". Quindi il parametro
 `user` sarà necessario al login anche per applicazioni che non
-richiedono credenziali di validazione, per poter richiedere una nuova
+richiedono credenziali di validazione, per poter avviare una nuova
 sessione utente.
+
+
+### Tipologie di accesso
+
+Janox prevede tre diverse modalità di accedere ad una applicazione. La
+tipologia di accesso effettuato verrà determinata dai
+[parametri](#Parametri) passati alla pagina di login.
+
+Le tre modalità di accesso sono:
+
+ - #### Accesso standard
+
+   Quando si effettua il login tramite un nome utente registrato
+   (applicazioni con validazione o validazione mista) o con utente
+   `default` (applicazioni senza validazione) si accede ad una sessione
+   standard di esecuzione (per ulteriori dettagli vedere l'argomento
+   [validazione](Validazione)).
+
+   L'utente, in oltre, può essere collegato ad un'area specifica in un
+   contesto ASP e quindi limitato automaticamente ad un sottoinsieme dei 
+   dati, in base al proprio ASP-ID (Per i dettagli vedi [ASP
+   (Application Service Provider)](ASP)).
+
+   L'utente validato sarà utilizzato per tutte le attività, nei limiti
+   dei ruoli e diritti assegnati all'utente e delle profilazioni
+   impostate per il suo ruolo. All'utente saranno disponibili solo le
+   risorse esposte dall'applicazione e, se non esplicitamente indicato,
+   non avrà accesso a funzionalità al di fuori di quelle strettamente
+   applicative.
+
+ - #### Accesso di amministrazione
+
+   Per ogni applicazione viene automaticamente creata una figura di
+   amministrazione. L'accesso come amministratore si ottiene effettuando 
+   il login con l nome utente `root`. L'utente `root` viene inizialmente 
+   creato senza password ma sarà possibile impostarne una al primo
+   accesso o ad ogni successivo accesso di amministrazione.
+
+   L'utente `root` ha per definizione tutti i ruoli e tutti i diritti
+   definiti e quindi avrà accesso a tutte le funzionalità applicative.
+   In un contesto ASP l'utente `root` non è limitato ad un singolo
+   ASP-ID, ma può impostare a piacimento quello che vuole fra gli ASP-ID 
+   definiti, oltre ad avere accesso a funzionalità di amministrazione
+   trasversali alle varie aree ASP.
+
+   L'utente `root` di amministrazione potrà accedere ad una serie di
+   funzionalità di alto livello, accessibili tramite il tasto destro del 
+   mouse, sotto la voce "Administrator" (vedi
+   [amministrazione](Amministrazione) delle applicazioni Janox).
+
+ - #### Accesso di sviluppo
+
+   Per accedere ad una sessione di sviluppo sarà necessario fornire al
+   login, oltre alle credenziali relative ad utente e password, anche il 
+   nome ed eventualmente la password di uno sviluppatore abilitato (vedi 
+   [sotto](#Parametri)).
+
+   Per abilitare uno sviluppatore in una piattaforma occorre aggiungerlo 
+   nel file `janox/jxrn/developers` dove è possibile anche assegnargli
+   una password, comunemente detta "key", per distinguerla dalla
+   password dell'utente.
+
+   Il file `developers` accetta la definizione di sviluppatori con
+   questa sintassi:
+
+   ```php 
+   o2def:developer("developer", "key");
+   ```
+
+   dove `developer` è il nome del nuovo sviluppatore e `key` è la
+   password assegnata, in chiaro o in formato MD5. Se non si vuole
+   assegnare alcuna password allo svilupaptore è possibile omettere il
+   parametro `key`.
+
+   Di default, per ragioni di sicurezza, il file `developers` non viene
+   fornito con la runtime ma ne viene fornito il modello
+   `devolpers.std`. Per abilitare il file sarà necessario rimuovere
+   l'estensione `.std`. Di default il file di modello contiene la
+   definizione dello sviluppatore `superuser` senza password.
+
+   Accedendo come sviluppatore, indipendentemente dalle credenziali
+   utente utilizzate, sarà possibile accedere sempre a tutte le
+   funzionalità di amministrazione dell'utente `root`, oltre ad una
+   serie di funzionalità specifiche dedicate allo sviluppo, sempre dal
+   tasto destro del mouse, sotto il menu con il nome dello sviluppatore. 
+   In un contesto di sviluppo concorrente, lo sviluppatore potrà
+   accedere alla propria versione delle risorse in check.
+
+   Per ulteriori dettagli sulle attività dello sviluppatore vedi
+   l'argomento [sviluppo](sviluppo).
 
 
 ### Parametri
@@ -118,5 +208,5 @@ opzioni:
  * "DB log" nella sezione "Development": serve ad iniziare una sessione
    di sviluppo con il database tracing delle query attivo.
 
-Ad ogni login verranno memorizzate le informazioni impostate per 
+Ad ogni login verranno memorizzate le informazioni impostate per
 l'applicazione corrente.
