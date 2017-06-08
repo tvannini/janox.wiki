@@ -22,7 +22,7 @@ sessione utente.
 
 Janox prevede tre diverse modalità di accedere ad una applicazione. La
 tipologia di accesso effettuato verrà determinata dai
-[parametri](#Parametri) passati alla pagina di login.
+[parametri](#parametri) passati alla pagina di login.
 
 Le tre modalità di accesso sono:
 
@@ -71,7 +71,7 @@ Le tre modalità di accesso sono:
    Per accedere ad una sessione di sviluppo sarà necessario fornire al
    login, oltre alle credenziali relative ad utente e password, anche il 
    nome ed eventualmente la password di uno sviluppatore abilitato (vedi 
-   [sotto](#Parametri)).
+   [sotto](#parametri)).
 
    Per abilitare uno sviluppatore in una piattaforma occorre aggiungerlo 
    nel file `janox/jxrn/developers` dove è possibile anche assegnargli
