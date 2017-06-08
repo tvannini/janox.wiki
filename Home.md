@@ -9,4 +9,4 @@ provided in english.
 ---
 
 If you are new to Janox you can start from [installation](Installazione)
-documentation.
+documentation or from [how to run Demo application](Demo).
