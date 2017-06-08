@@ -91,8 +91,8 @@ Eseguendo `php jxserver.php` o `php jxserver.php start` con i parametri
 di default Janox Mini WEB Server risponderà sui seguenti indirizzi:
 
  * `http://localhost:8333`: Alias di default della runtime Janox. A
-   questo indirizzo risponderà la pagina principale di login Janox (Vedi
-   l'argomento [login](login)).
+   questo indirizzo risponderà la pagina principale di [login](login) 
+   di Janox.
 
  * `http://localhost:8333/janox`: Alias delle risorse della runtime
    Janox (JS, CSS, immagini, ecc...), al quale verranno richieste dalle
@@ -101,13 +101,12 @@ di default Janox Mini WEB Server risponderà sui seguenti indirizzi:
  * `http://localhost:8333/jxdemo`: Alias dell'applicazione Demo. Il
    login potrà essere effettuato a questo indirizzo tramite l'URL
    `http://localhost:8333/jxdemo/jxdemo.php?user` o tramite la pagina di
-   login della runtime all'indirizzo `http://localhost:8333` (vedi
-   l'argomento [login](login)).
+   [login](login) della runtime all'indirizzo `http://localhost:8333`.
 
 Quindi per eseguire l'applicazione Demo tramite Janox Mini WEB Server
 seguire questi passi:
 
- 1. eseguire, dalla riga di comando, `php jxserver.php`, con i path
+ 1. dalla riga di comando eseguire `php jxserver.php`, con i path
     necessari per l'eseguibile PHP e per lo script del server Janox;
 
  2. aprire il browser e navigare all'indirizzo `http://localhost:8333/`;
