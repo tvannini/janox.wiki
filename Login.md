@@ -10,11 +10,11 @@ La pagina principale dell'applicazione sarà richiamabile all'indirizzo
 `<domain>/jxdemo/jxdemo.php`.
 
 Per richiedere un nuovo acceso ad una applicazione Janox sarà necessario 
-passare il parametro `user` (vedi sotto). Senza questo parametro Janox
-tenterà di connettersi ad una sessione applicativa già istanziata e
-validata e, in assenza, ritornerà un "login error". Quindi il parametro
-`user` sarà necessario al login anche per applicazioni che non
-richiedono credenziali di validazione, per poter avviare una nuova
+passare il parametro `user` (vedi [sotto](#parametri)). Senza questo 
+parametro Janox tenterà di connettersi ad una sessione applicativa già 
+istanziata e validata e, in assenza, ritornerà un "login error". Quindi 
+il parametro `user` sarà necessario al login anche per applicazioni che 
+non richiedono credenziali di validazione, per poter avviare una nuova
 sessione utente.
 
 
