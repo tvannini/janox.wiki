@@ -5,7 +5,7 @@ Per eseguire il login ad una applicazione Janox basta navigare
 all'indirizzo della pagina principale dell'applicazione, passando una
 serie di parametri, descritti sotto.
 
-Prendiamo ad esempio l'applicazione Demo, mappata sull'alias `/jxdoc`.
+Prendiamo ad esempio l'applicazione Demo, mappata sull'alias `/jxdemo`.
 La pagina principale dell'applicazione sarà richiamabile all'indirizzo
 `<domain>/jxdemo/jxdemo.php`.
 
