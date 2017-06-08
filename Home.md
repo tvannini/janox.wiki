@@ -13,5 +13,5 @@ l'applicazione Demo](Demo).
 
  - [Installazione](Installazione)
  - [Janox Mini WEB Server](JXServer)
- - [L'applicazione Demo](Demo)
  - [Accedere alle applicazioni](Login)
+ - [L'applicazione Demo](Demo)
