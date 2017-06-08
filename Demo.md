@@ -21,6 +21,5 @@ alias (o virtual-host) sia la WEB root della runtime
 Se l'alias assegnato all'applicazione Demo è `/jxdemo` sarà possibile
 entrare nell'applicazione aprendo il browser e navigando all'indirizzo
 `<domain>/jxdemo/jxdemo.php?user=default` oppure tramite la pagina di
-login di Janox, come descritto nella documentazione di [login](Login) di
-Janox.
+[login](Login) di Janox.
 
