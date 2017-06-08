@@ -134,7 +134,7 @@ La pagina principale dell'applicazione accetta questi parametri:
  * `developer`: Serve ad indicare il nome dello sviluppatore, per
    attivare una sessione di sviluppo. Il nome del developer fornito deve 
    essere uno di quelli attivati in runtime tramite il file
-   `jxrnt/devopers` (vedi l'argomento [sviluppo](sviluppo)).
+   `jxrnt/devopers` (vedi [sopra](#accesso-di-sviluppo)).
 
  * `key`: Fornisce la password dello sviluppatore indicato tramite il
    parametro `developer`. La password deve coincidere, testualmente o
