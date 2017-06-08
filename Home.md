@@ -15,3 +15,13 @@ l'applicazione Demo](Demo).
  - [Janox Mini WEB Server](JXServer)
  - [Accedere alle applicazioni](Login)
  - [L'applicazione Demo](Demo)
+
+
+### Appendici
+
+ - [Functions reference](www.janox.it/doc/reference/index.html)
+   Documentazione e sintassi delle funzioni utilizzabili negli script
+   Janox
+ - [Introduzione allo sviluppo](www.janox.it/doc/guide/index.html) Testo
+   introduttivo allo sviluppo di applicazioni Janox, un po' vecchio ma
+   ancora ampiamente efficace per le prime esperienze
