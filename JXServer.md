@@ -1,6 +1,10 @@
 Janox Mini WEB Server
 ---------------------
 
+> *ATTENZIONE: Janox Mini WEB Server è stato introdotto nella release*
+> *Janox 2.3.00. Quindi assicurarsi di avere una versione Janox 2.3.00*
+> *o superiore per poter utilizzare questa funzionalità.*
+
 Janox Mini WEB Server è il modo più semplice di eseguire applicazioni
 Janox, senza bisogno di una installazione completa di PHP in un WEB
 Server.
