@@ -83,7 +83,8 @@ Le tre modalità di accesso sono:
    Il file `developers` accetta la definizione di sviluppatori con
    questa sintassi:
 
-   ```php o2def:developer("developer", "key");
+   ```php
+   o2def:developer("developer", "key");
    ```
 
    dove `developer` è il nome del nuovo sviluppatore e `key` è la
