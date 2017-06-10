@@ -37,7 +37,7 @@ Le tre modalità di accesso sono:
    L'utente, in oltre, può essere collegato ad un'area specifica in un
    contesto ASP e quindi limitato automaticamente ad un sottoinsieme dei 
    dati, in base al proprio ASP-ID (Per i dettagli vedi [ASP
-   (Application Service Provider)](ASP)).
+   (Application Service Provider)](asp)).
 
    L'utente validato sarà utilizzato per tutte le attività, nei limiti
    dei ruoli e diritti assegnati all'utente e delle profilazioni
