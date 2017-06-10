@@ -10,10 +10,10 @@ La pagina principale dell'applicazione sarà richiamabile all'indirizzo
 `<domain>/jxdemo/jxdemo.php`.
 
 Per richiedere un nuovo acceso ad una applicazione Janox sarà necessario 
-passare il parametro `user` (vedi [sotto](#parametri)). Senza questo 
-parametro Janox tenterà di connettersi ad una sessione applicativa già 
-istanziata e validata e, in assenza, ritornerà un "login error". Quindi 
-il parametro `user` sarà necessario al login anche per applicazioni che 
+passare il parametro `user` (vedi [sotto](#parametri)). Senza questo
+parametro Janox tenterà di connettersi ad una sessione applicativa già
+istanziata e validata e, in assenza, ritornerà un "login error". Quindi
+il parametro `user` sarà necessario al login anche per applicazioni che
 non richiedono credenziali di validazione, per poter avviare una nuova
 sessione utente.
 
@@ -40,11 +40,12 @@ Le tre modalità di accesso sono:
    (Application Service Provider)](asp)).
 
    L'utente validato sarà utilizzato per tutte le attività, nei limiti
-   dei ruoli e diritti assegnati all'utente e delle profilazioni
-   impostate per il suo ruolo. All'utente saranno disponibili solo le
-   risorse esposte dall'applicazione e, se non esplicitamente indicato,
-   non avrà accesso a funzionalità al di fuori di quelle strettamente
-   applicative.
+   dei [ruoli e diritti](granting) assegnati all'utente e delle
+   profilazioni impostate per il suo ruolo. All'utente saranno
+   disponibili solo le risorse esposte dall'applicazione e, se non
+   esplicitamente indicato, non avrà accesso a funzionalità al di fuori
+   di quelle strettamente applicative.
+
 
  - #### Accesso di amministrazione
 
@@ -54,17 +55,18 @@ Le tre modalità di accesso sono:
    creato senza password ma sarà possibile impostarne una al primo
    accesso o ad ogni successivo accesso di amministrazione.
 
-   L'utente `root` ha per definizione tutti i ruoli e tutti i diritti
-   definiti e quindi avrà accesso a tutte le funzionalità applicative.
-   In un contesto ASP l'utente `root` non è limitato ad un singolo
-   ASP-ID, ma può impostare a piacimento quello che vuole fra gli ASP-ID 
-   definiti, oltre ad avere accesso a funzionalità di amministrazione
-   trasversali alle varie aree ASP.
+   L'utente `root` ha per definizione tutti i [ruoli](granting) e tutti
+   i [diritti](granting) definiti e quindi avrà accesso a tutte le
+   funzionalità applicative. In un contesto ASP l'utente `root` non è
+   limitato ad un singolo ASP-ID, ma può impostare a piacimento quello
+   che vuole fra gli ASP-ID definiti, oltre ad avere accesso a
+   funzionalità di amministrazione trasversali alle varie aree ASP.
 
    L'utente `root` di amministrazione potrà accedere ad una serie di
    funzionalità di alto livello, accessibili tramite il tasto destro del 
    mouse, sotto la voce "Administrator" (vedi
    [amministrazione](Amministrazione) delle applicazioni Janox).
+
 
  - #### Accesso di sviluppo
 
@@ -81,8 +83,7 @@ Le tre modalità di accesso sono:
    Il file `developers` accetta la definizione di sviluppatori con
    questa sintassi:
 
-   ```php 
-   o2def:developer("developer", "key");
+   ```php o2def:developer("developer", "key");
    ```
 
    dove `developer` è il nome del nuovo sviluppatore e `key` è la
