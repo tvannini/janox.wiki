@@ -13,7 +13,7 @@ Struttura della cartella di runtime Janox
           - `dev.js` JavaScript per il controllo delle sessioni di sviluppo
           - `env_[built-date].js` (*) JavaScript del client Janox
        - `trn/` Transient folder, per la pubblicazione di file _transitori_
-       - `index.html` Main page della runtime (vedi [pagina di login](login#pagina_di_login))
+       - `index.html` Main page della runtime (vedi [pagina di login](login#pagina-di-login-janox))
        - `jxf.php` (*) End point per le request di risorse in modalità _streaming_
        - `jxr.php` (*) End point per le request AJAX del client Janox
     - `lib/` Cartella dei moduli di runtime
