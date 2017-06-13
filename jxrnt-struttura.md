@@ -1,0 +1,32 @@
+Struttura della cartella di runtime Janox
+-----------------------------------------
+
+ - `jxrnt/`
+    - `data/` Cartella delle persistenze di sistema (SQLite)
+    - `doc/` root di JXDocumentor, integrazione per documentare le applicazioni Janox
+    - `htdocs/` WEB root della runtime Janox
+       - `css/` Cartella dei temi distribuiti in runtime
+       - `doc/` Documentazione: reference delle funzioni
+       - `img/` Cartella delle immagini utilizzate in runtime
+       - `index/` JS, temi e immagini utilizzati dalla main page
+       - `js/` Cartella dei JavaScript Janox
+          - `dev.js` JavaScript per il controllo delle sessioni di sviluppo
+          - `env_[built-date].js` (*) JavaScript del client Janox
+       - `trn/` Transient folder, per la pubblicazione di file _transitori_
+       - `index.html` Main page della runtime (vedi [pagina di login](login#pagina_di_login))
+       - `jxf.php` (*) End point per le request di risorse in modalità _streaming_
+       - `jxr.php` (*) End point per le request AJAX del client Janox
+    - `lib/` Cartella dei moduli di runtime
+       - `dbms/` Cartella dei gateway di connettività
+          - `jxdb_[dbms].inc` (*) Gateway di connettività specifico per DBMS
+       - `prgs/` Cartella dei programmi di sistema
+       - `jxapp.inc` (*) Modulo: classi relative al contesto Applicazione
+       - `jxcore.inc` (*) Modulo: classi relative al contesto Runtime
+       - `jxenv.inc` (*) Modulo: classi relative al contesto Programma
+       - `jxfnx.inc` (*) Modulo: funzioni pubbliche Janox
+       - `jxhtml.inc` (*) Modulo: classi relative al contesto Interfaccia HTML
+       - `jxjs.inc` (*) Modulo: classi relative al contesto AJAX
+       - `jxui.inc` (*) Modulo: classi relative alle astrazioni di interfaccia
+    - `developers.std` Modello per l'edizione del file `developers` (vedi [sviluppo](sviluppo))
+    - `janox.ini.std` Modello per l'edizione del file `janox.ini`
+    - `jxrnt.php` File principale della runtime: file da includere per utilizzare Janox
