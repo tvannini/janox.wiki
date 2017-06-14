@@ -19,6 +19,7 @@ l'applicazione Demo](Demo).
 
 ### Appendici
 
+ - [Struttura della cartella di runtime](JXRNT-struttura)
  - [Functions reference](http://www.janox.it/doc/reference/index.html)
    Documentazione e sintassi delle funzioni utilizzabili negli script
    Janox
