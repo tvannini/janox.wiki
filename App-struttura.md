@@ -91,4 +91,4 @@ La pagina principale contiene anche la variabile `$jxrnt`, il cui valore indica 
 
 ### Cartella dei log
 
-La cartella `logs/` conterrà i log prodotti dall'applicazione. In particolare in questa cartella saranno creati i log di sviluppo per i singoli sviluppatori, con nome `[developer].log` (vedi la documentazione relativa alla funzione [o2log](/doc/reference/o2log.html)).
+La cartella `logs/` conterrà i log prodotti dall'applicazione. In particolare in questa cartella saranno creati i log di sviluppo per i singoli sviluppatori, con nome `[developer].log` (vedi la documentazione relativa alla funzione [o2log](doc/reference/o2log.html)).
