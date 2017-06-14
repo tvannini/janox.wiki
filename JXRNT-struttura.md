@@ -15,7 +15,7 @@ Struttura della cartella di runtime Janox
        - [`img/`](/tvannini/jxrnt/tree/master/htdocs/img) 
          Cartella delle immagini utilizzate in runtime
        - [`index/`](/tvannini/jxrnt/tree/master/htdocs/index) 
-         JS, temi e immagini utilizzati dalla main page
+         JS, temi e risorse utilizzati dalla main page
        - [`js/`](/tvannini/jxrnt/tree/master/htdocs/js) 
          Cartella dei JavaScript Janox 
           - [`dev.js`](/tvannini/jxrnt/blob/master/htdocs/js/dev.js) 
