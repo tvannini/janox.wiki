@@ -25,6 +25,8 @@ la community Janox, allora visita il nostro sito
 
  - [Cartella di runtime](JXRNT-struttura) Struttura e contenuti della 
    cartella di runtime Janox `jxrnt`
+ - [Cartella applicazione](app-struttura) Struttura e contenuti della 
+   cartella di applicazione Janox
  - [Functions reference](http://www.janox.it/doc/reference/index.html)
    Documentazione e sintassi delle funzioni utilizzabili negli script
    Janox
