@@ -7,7 +7,7 @@
        - [`jxdemo.php`](/tvannini/jxrnt/blob/master/htdocs/jxapp.php)
          [Pagina principale dell'applicazione](#pagina-principale)
     - `logs/` [Cartella dei log](#cartella-dei-log)
-    - `models/` Cartella dei modelli per la reportistica
+    - `models/` [Cartella dei modelli per la reportistica](#cartella-dei-modelli)
     - `prgs/` Cartella dei moduli di applicazione (repository e programmi)
     - `users/` Cartella degli spazi temporanei per utente
     - `jxdemo.ini` File di configurazione dell'applicazione
@@ -92,3 +92,9 @@ La pagina principale contiene anche la variabile `$jxrnt`, il cui valore indica 
 ### Cartella dei log
 
 La cartella `logs/` conterrà i log prodotti dall'applicazione. In particolare in questa cartella saranno creati i log di sviluppo per i singoli sviluppatori, con nome `[developer].log` (vedi la documentazione relativa alla funzione [o2log](http://www.janox.it/doc/reference/o2log.html)).
+
+
+### Cartella dei modelli
+
+La cartella `models/` contiene i template necessari alle procedure di stampa e reporting, in particolare i file `.rep` utilizzati da [Report Manager](http://reportman.sourceforge.net) e i file `.odt` per le suite di Office.
+
