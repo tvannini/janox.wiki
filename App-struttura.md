@@ -14,7 +14,7 @@
 
 ### Cartella root
 
-Un'applicazione Janox è completamente contenuta nella sotto-struttura di un'unica directory.
+Un'applicazione Janox è completamente contenuta nella sotto-struttura di un'unica directory, detta "root" dell'applicazione.
 
 Copiando la cartella principale dell'applicazione si copiano la totalità dei moduli necessari al suo sviluppo e alla sua esecuzione.
 
