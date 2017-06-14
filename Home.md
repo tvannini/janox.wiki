@@ -1,8 +1,8 @@
 Benvenuto in Janox wiki
 -----------------------
 
-Qui potrai trovare informazioni ed articoli su funzionalità specifiche
-di Janox.
+Qui potrai trovare documentazioni, informazioni ed articoli su 
+funzionalità specifiche di Janox.
 
 Se sei nuovo in Janox puoi iniziare dalla documentazione relativa
 all'[installazione](Installazione) oppure da [come eseguire
