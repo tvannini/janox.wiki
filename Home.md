@@ -8,6 +8,10 @@ Se sei nuovo in Janox puoi iniziare dalla documentazione relativa
 all'[installazione](Installazione) oppure da [come eseguire
 l'applicazione Demo](Demo).
 
+Se invece stai cercando informazioni sulle attività, i servizi o 
+la community Janox, allora visita il nostro sito 
+[www.janox.it](http://www.janox.it).
+
 
 ### Indice
 
