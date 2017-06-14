@@ -19,7 +19,8 @@ l'applicazione Demo](Demo).
 
 ### Appendici
 
- - [Struttura della cartella di runtime](JXRNT-struttura)
+ - [Cartella di runtime](JXRNT-struttura) Struttura e contenuti della 
+   cartella di runtime Janox `jxrnt`
  - [Functions reference](http://www.janox.it/doc/reference/index.html)
    Documentazione e sintassi delle funzioni utilizzabili negli script
    Janox
