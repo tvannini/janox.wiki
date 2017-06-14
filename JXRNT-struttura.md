@@ -1,22 +1,22 @@
 Struttura della cartella di runtime Janox
 -----------------------------------------
 
- - [`jxrnt/`](tvannini/jxrnt)
-    - [`data/`](tvannini/jxrnt/tree/master/data) 
+ - [`jxrnt/`](/tvannini/jxrnt)
+    - [`data/`](/tvannini/jxrnt/tree/master/data) 
       Cartella delle persistenze di sistema (SQLite)
-    - [`doc/`](tvannini/jxrnt/tree/master/doc) 
+    - [`doc/`](/tvannini/jxrnt/tree/master/doc) 
       root di JXDocumentor, integrazione per documentare le applicazioni Janox
-    - [`htdocs/`](tvannini/jxrnt/tree/master/htdocs) 
+    - [`htdocs/`](/tvannini/jxrnt/tree/master/htdocs) 
       WEB root della runtime Janox
-       - [`css/`](tvannini/jxrnt/tree/master/htdocs/css) 
+       - [`css/`](/tvannini/jxrnt/tree/master/htdocs/css) 
          Cartella dei temi distribuiti in runtime
-       - [`doc/`](tvannini/jxrnt/tree/master/htdocs/doc) 
+       - [`doc/`](/tvannini/jxrnt/tree/master/htdocs/doc) 
          Documentazione: reference delle funzioni
-       - [`img/`](tvannini/jxrnt/tree/master/htdocs/img) 
+       - [`img/`](/tvannini/jxrnt/tree/master/htdocs/img) 
          Cartella delle immagini utilizzate in runtime
-       - [`index/`](tvannini/jxrnt/tree/master/htdocs/index) 
+       - [`index/`](/tvannini/jxrnt/tree/master/htdocs/index) 
          JS, temi e immagini utilizzati dalla main page
-       - [`js/`](tvannini/jxrnt/tree/master/htdocs/js) 
+       - [`js/`](/tvannini/jxrnt/tree/master/htdocs/js) 
          Cartella dei JavaScript Janox 
           - [`dev.js`](/tvannini/jxrnt/blob/master/htdocs/js/dev.js) 
             JavaScript per il controllo delle sessioni di sviluppo
@@ -29,11 +29,11 @@ Struttura della cartella di runtime Janox
          End point per le request di risorse in modalità _streaming_
        - [`jxr.php`](/tvannini/jxrnt/blob/master/htdocs/jxr.php) :lock: 
          End point per le request AJAX del client Janox
-    - [`lib/`](tvannini/jxrnt/tree/master/lib) Cartella dei moduli di runtime 
-       - [`dbms/`](tvannini/jxrnt/tree/master/lib/dbms) Cartella dei  gateway di connettività
+    - [`lib/`](/tvannini/jxrnt/tree/master/lib) Cartella dei moduli di runtime 
+       - [`dbms/`](/tvannini/jxrnt/tree/master/lib/dbms) Cartella dei  gateway di connettività
           - [`jxdb_[dbms].inc`](/tvannini/jxrnt/blob/master/lib/dbms/jxdb_postgres.inc) :lock: 
             Gateway di connettività specifico per DBMS
-       - [`prgs/`](tvannini/jxrnt/tree/master/lib/prgs) Cartella dei programmi di sistema
+       - [`prgs/`](/tvannini/jxrnt/tree/master/lib/prgs) Cartella dei programmi di sistema
        - [`jxapp.inc`](/tvannini/jxrnt/blob/master/lib/jxapp.inc) :lock: 
          Modulo: classi relative al contesto Applicazione
        - [`jxcore.inc`](/tvannini/jxrnt/blob/master/lib/jxcore.inc) :lock: 
