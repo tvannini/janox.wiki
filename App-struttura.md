@@ -8,9 +8,9 @@
          [Pagina principale dell'applicazione](#pagina-principale)
     - `logs/` [Cartella dei log](#cartella-dei-log)
     - `models/` [Cartella dei modelli per la reportistica](#cartella-dei-modelli)
-    - `prgs/` Cartella dei moduli di applicazione (repository e programmi)
-    - `users/` Cartella degli spazi temporanei per utente
-    - `jxdemo.ini` File di configurazione dell'applicazione
+    - `prgs/` [Cartella dei moduli di applicazione (repository e programmi)](#cartella-dei-moduli)
+    - `users/` [Cartella degli spazi temporanei per utente](#cartella-utenti)
+    - `jxdemo.ini` [File di configurazione dell'applicazione](#file-di-configurazione)
 
 ### Cartella root
 
@@ -63,38 +63,96 @@ verrà usato automaticamente come _favorite icon_ dell'applicazione.
 
 ### Transient folder
 
-Cartella per la produzione dei file _transitori_, necessari alla 
-consegna di risorse per il download. Vedi la documentazione relativa 
-alla modalità di consegna delle risorse, nella configurazione 
-generale dell'applicazione.
+Cartella per la produzione dei file _transitori_, necessari alla
+consegna di risorse per il download. Vedi la documentazione relativa
+alla modalità di consegna delle risorse, nella configurazione generale
+dell'applicazione.
 
 
 ### Pagina principale
 
 Il nome di un'applicazione Janox non è _hard coded_ nei moduli o nella
-configurazione dell'applicazione, ma dipende dal file di accesso 
+configurazione dell'applicazione, ma dipende dal file di accesso
 utilizzato di volta in volta.
 
-Se, ad esempio, si entra con main-page `myapp.php` l'applicazione si 
+Se, ad esempio, si entra con main-page `myapp.php` l'applicazione si
 chiamerà `myapp`, mentre se si entra tramite la main-page `yourapp.php`
 l'applicazione si chiamerà `yourapp` e così via.
 
-Quindi, per ogni applicazione, sarà possibile avere più pagine principali, 
-ognuna con nome diverso.
+Quindi, per ogni applicazione, sarà possibile avere più pagine
+principali, ognuna con nome diverso.
 
-Questo sistema è molto comodo per differenziare le configurazioni in base all'indirizzo di accesso. Infatti la runtime Janox cercherà in root un file di configurazione che abbia lo stesso nome dell'applicazione.
+Questo sistema è molto comodo per differenziare le configurazioni in
+base all'indirizzo di accesso. Infatti la runtime Janox cercherà in root
+un file di configurazione che abbia lo stesso nome dell'applicazione.
 
-Quindi, tornando all'esempio precedente, se si entra con main-page `myapp.php` la runtime cercherà il file di configurazione `myapp.ini`, mentre se si entra tramite la main-page `yourapp.php` la runtime caricherà il file di configurazione `yourapp.ini` e così via.
+Quindi, tornando all'esempio precedente, se si entra con main-page
+`myapp.php` la runtime cercherà il file di configurazione `myapp.ini`,
+mentre se si entra tramite la main-page `yourapp.php` la runtime
+caricherà il file di configurazione `yourapp.ini` e così via.
 
-La pagina principale contiene anche la variabile `$jxrnt`, il cui valore indica la runtime Janox in uso per l'applicazione.
+La pagina principale contiene anche la variabile `$jxrnt`, il cui valore
+indica la runtime Janox in uso per l'applicazione.
 
 
 ### Cartella dei log
 
-La cartella `logs/` conterrà i log prodotti dall'applicazione. In particolare in questa cartella saranno creati i log di sviluppo per i singoli sviluppatori, con nome `[developer].log` (vedi la documentazione relativa alla funzione [o2log](http://www.janox.it/doc/reference/o2log.html)).
+La cartella `logs/` conterrà i log prodotti dall'applicazione. In
+particolare in questa cartella saranno creati i log di sviluppo per i
+singoli sviluppatori, con nome `[developer].log` (vedi la documentazione
+relativa alla funzione
+[o2log](http://www.janox.it/doc/reference/o2log.html)).
 
 
 ### Cartella dei modelli
 
-La cartella `models/` contiene i template necessari alle procedure di stampa e reporting, in particolare i file `.rep` utilizzati da [Report Manager](http://reportman.sourceforge.net) e i file `.odt` per le suite di Office.
+La cartella `models/` contiene i template necessari alle procedure di
+stampa e reporting, in particolare i file `.rep` utilizzati da [Report
+Manager](http://reportman.sourceforge.net) e i file `.odt` per le suite
+di Office.
 
+
+### Cartella dei moduli
+
+La cartella `prgs/` contiene il cuore delle logiche applicative.
+
+In questa cartella sono presenti file di 3 diverse categorie:
+
+ - file di definizione dei repository applicativi;
+ - file `.prg` e `.prf` di definizione dei singoli programmi;
+ - file vari di inclusione server-side (librerie PHP, header HTML,
+   ecc...).
+
+In questa cartella, durante le attività di sviluppo, verranno create le
+sottocartelle personali dei singoli developer, che conterranno le
+versioni non ancora confermate degli sviluppi in corso.
+
+
+### Cartella utenti
+
+La cartella `users/` contiene i file-system associati alle singole
+sessioni utente.
+
+I contenuti di questa cartella sono da considerarsi temporanei: per
+garantire la persistenza delle risorse prodotte nelle cartelle degli
+utenti i file devono essere spostati in altro file-system applicativo,
+prima della conclusione della singola sessione utente.
+
+
+### File di configurazione
+
+Come abbiamo visto con la [pagina principale](#pagina-principale)
+l'applicazione caricherà il file di configurazione relativo al nome
+applicazione utilizzato.
+
+Quindi i file di configurazione di un'applicazione possono essere più di
+uno, ognuno con nome diverso, per rispondere a diverse esigenze di
+accesso.
+
+Ad esempio, è possibile avere `myapp.ini` e `myservice.ini` per
+differenziare la configurazione in caso di accesso standard e in caso di
+utilizzo dell'applicazione come WEB Service, in base alla main-page
+utilizzata, `myapp.php` o `myservice.php`.
+
+Per ulteriori dettagli sul file di configurazione vedere la
+documentazione relativa alla configurazione generale dell'applicazione.
