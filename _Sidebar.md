@@ -12,6 +12,8 @@
 
 [Cartella di runtime](JXRNT-struttura)
 
+[Cartella applicazione](app-struttura)
+
 [Functions reference](http://www.janox.it/doc/reference/index.html)
 
 [Introduzione allo sviluppo](http://www.janox.it/doc/guide/index.html)
