@@ -1,3 +1,5 @@
+[Home](Home)
+
 [Installazione](Installazione)
 
 [Janox Mini WEB Server](JXServer)
