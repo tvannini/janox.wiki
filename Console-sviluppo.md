@@ -7,7 +7,7 @@ vedrà nell'angolo in basso a destra questa barra:
 
 ![Console closed](/tvannini/janox/wiki/img/console_closed.png)
 
-Cliccando sull'immagine si apre la console di sviluppo:
+Cliccando sulla barra si aprirà la console di sviluppo:
 
 ![Console open](/tvannini/janox/wiki/img/console.png)
 
