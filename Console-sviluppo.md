@@ -5,11 +5,11 @@ Quando si accede ad una sessione in sviluppo (vedi [accesso di
 sviluppo](/tvannini/janox/wiki/Login#accesso-di-sviluppo)) si 
 vedrà nell'angolo in basso a destra questa barra:
 
-![Console closed](/tvannini/janox/wiki/img/console_closed.png)
+[[img/console_closed.png]]
 
 Cliccando sulla barra si aprirà la console di sviluppo:
 
-![Console open](/tvannini/janox/wiki/img/console.png)
+[[img/console.png]]
 
  - ![Search](/tvannini/jxrnt/blob/master/htdocs/img/dev/select.png)
  - ![Execute / evaluate](/tvannini/jxrnt/blob/master/htdocs/img/dev/exe.png)
