@@ -19,7 +19,8 @@ la community Janox, allora visita il nostro sito
  - [Janox Mini WEB Server](JXServer)
  - [Accedere alle applicazioni](Login)
  - [L'applicazione Demo](Demo)
-
+ - [Sviluppo](Sviluppo)
+    * [Console di sviluppo](Console-sviluppo)
 
 ### Appendici
 
