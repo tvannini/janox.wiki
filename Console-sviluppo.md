@@ -2,14 +2,16 @@ Strumenti client di sviluppo: la console
 ========================================
 
 Quando si accede ad una sessione in sviluppo (vedi [accesso di 
-sviluppo](/tvannini/janox/wiki/Login#accesso-di-sviluppo)) si 
-vedrà nell'angolo in basso a destra questa barra:
+sviluppo](Login#accesso-di-sviluppo)) si vedrà nell'angolo in 
+basso a destra questa barra:
 
 ![Closed console](img/console_closed.png)
 
 Cliccando sulla barra si aprirà la console di sviluppo:
 
 ![Console](img/console.png)
+
+
 
  - ![Search](/tvannini/jxrnt/blob/master/htdocs/img/dev/select.png)
  - ![Execute / evaluate](/tvannini/jxrnt/blob/master/htdocs/img/dev/exe.png)
