@@ -8,6 +8,9 @@
 
 [L'applicazione Demo](Demo)
 
+[Sviluppo](Sviluppo)
+ - [Console di sviluppo](Console-sviluppo)
+
 # 
 
 [Cartella di runtime](JXRNT-struttura)
