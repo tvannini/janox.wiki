@@ -89,7 +89,7 @@ Le tre modalità di accesso sono:
 
    dove `developer` è il nome del nuovo sviluppatore e `key` è la
    password assegnata, in chiaro o in formato MD5. Se non si vuole
-   assegnare alcuna password allo svilupaptore è possibile omettere il
+   assegnare alcuna password allo sviluppatore è possibile omettere il
    parametro `key`.
 
    Di default, per ragioni di sicurezza, il file `developers` non viene
