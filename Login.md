@@ -213,7 +213,7 @@ opzioni:
    di sviluppo con il database tracing delle query attivo (vedi la 
    documentazione relativa alla funzione 
    [o2sql_trace()](http://www.janox.it/doc/reference/o2log.html) e 
-   l'argomento [console di sviluppo](Console-sviluppo)).
+   l'argomento [console di sviluppo](Console-sviluppo#sql-trace)).
 
 Ad ogni login verranno memorizzate le informazioni impostate per
 l'applicazione corrente.
