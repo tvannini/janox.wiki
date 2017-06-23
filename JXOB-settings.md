@@ -31,7 +31,8 @@ premendo la combinazione di tasti `CTRL+P`.
 
 ![Settings](img/jxob/settings.png)
 
-L'interfaccia di *Settings* mostra in alto il file INI in uso.
+L'interfaccia della impostazioni mostra in alto il file INI in uso e
+permette di configurare questi parametri *generali*:
 
  - *Default developer*: è il nome dello sviluppatore da mostrare come
    preimpostato nella pagina di [login](JXOB-login).
@@ -48,3 +49,18 @@ L'interfaccia di *Settings* mostra in alto il file INI in uso.
          mappatura del tipo `J:` -> `[path-to]/janox` e, ad esempio, un 
          path come `J:/jxrnt/jxrnt.php`.
 
+ - *Temporary folder*: cartella in cui creare i file temporanei e 
+   personali dello sviluppatore. A meno di particolari esigenze, 
+   non sarà necessario impostare questo parametro, perché JXOB userà
+   la cartella temporanea di default per l'utente nel sistema in uso.
+
+ - *Design report executable*: path all'eseguibile di ReportManager 
+   per l'editing dei template di stampa. Questo parametro aiuta 
+   l'integrazione dell'editor in caso si utilizzino stampe tramite 
+   ReportManager (vedi [stampe](Stampe)).
+
+ - Flag *Integrate external CVS*: questo flag, quando abilitato, 
+   integra l'utilizzo di strumenti esterni di *versioning*, come 
+   *CVS* o *Git*, per la gestione dello sviluppo concorrente.
+   
+   Per maggiori dettagli vedi l'argomento [CVS](CVS).
