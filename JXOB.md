@@ -14,9 +14,39 @@ eseguito tramite Wine, con piene funzionalità.
 Per aprire Janox Open Builder eseguire il file `janox/bin/jxob.exe`
 (per Linux `wine janox/bin/jxob.exe`).
 
-Una volta avviato JXOB mostrerà l'interfaccia di login:
+Una volta avviato JXOB mostrerà questa interfaccia di login:
 
 ![Login](img/jxob/login.png)
 
 Inserire nel campo il nome del proprio sviluppatore: per i dettagli
 vedere l'argomento [sviluppo](sviluppo).
+
+Effettuato il login sarà possibile accedere alle funzionalità di 
+JXOB:
+
+ - [configurare l'interfaccia di sviluppo](JXOB-settings)
+ - [creare un nuovo progetto](New-project)
+ - [aprire un progetto recente](Recents)
+
+Una volta aperto un progetto recente o creatone uno nuovo, 
+JXOB mostrerà nella status-bar, in basso a sinistra, 
+il nome e il path dell'applicazione in sviluppo:
+
+![Status left](img/jxob/status-left.png)
+
+Tramite il menu principale ad albero sarà possibile accedere
+alla configurazione dei vari repository dell'applicazione:
+
+![Main menu](img/jxob/app-tree.png)
+
+Vediamo il dettaglio delle funzionalità:
+
+ * Impostazioni generali dell'applicazione:
+    - [proprietà dell'applicazione](App-properties)
+    - [repository dei modelli di dato](App-data-models)
+    - [repository delle variabili di applicazione](App-variables)
+    - [repository dei menu](App-menus)
+ * Connettività:
+    - [repository dei server e dei database](App-databases) 
+    - [repository delle tabelle](App-tables)
+ * [Programmi:](App-programs)
