@@ -33,8 +33,8 @@ premendo la combinazione di tasti `CTRL+P`.
 
 ![Settings](img/jxob/settings.png)
 
-L'interfaccia della impostazioni mostra in alto il file INI in uso e
-permette di configurare questi parametri *generali*:
+L'interfaccia delle impostazioni mostra in alto il file INI in uso e
+permette di configurare questi parametri generali:
 
  - *Default developer*: è il nome dello sviluppatore da mostrare come
    preimpostato nella pagina di [login](JXOB-login).
