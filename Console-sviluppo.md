@@ -120,7 +120,7 @@ mettere in difficoltà il caricamento della pagina.
 
 Il bottone
 ![ClearResult](/tvannini/jxrnt/blob/master/htdocs/img/dev/clear_up.png)
-permette di cancellare l'output presente nell'*area di risultato" (area
+permette di cancellare l'output presente nell'*area di risultato* (area
 superiore).
 
 Il bottone
