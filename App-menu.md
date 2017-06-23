@@ -1,4 +1,4 @@
 Application main menu
 ---------------------
 
-![Login](img/jxob/app-tree.png)
+![Main menu](img/jxob/app-tree.png)
