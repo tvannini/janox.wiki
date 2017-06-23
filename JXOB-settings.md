@@ -24,6 +24,8 @@ condiviso, i vari sviluppatori utilizzano tutti lo stesso eseguibile di
 JXOB (in cartella di rete) ma ognuno vuole mantenere le proprie
 configurazioni di base.
 
+### Impostazione delle preferenze
+
 Il file di configurazione in uso può essere editato sia come file di
 testo, sia tramite l'apposita interfaccia di configurazione di JXOB,
 accessibile dalla barra dei menu (in alto) *"Edit"* > *"Preferences"* o
