@@ -1,18 +1,18 @@
 Janox Open Builder
 ------------------
 
-Janox Open Builder, in breve JXOB, è l'interfaccia di sviluppo 
-dedicata alla produzione di progetti in architettura Janox.
+Janox Open Builder, in breve JXOB, è l'interfaccia di sviluppo dedicata
+alla produzione di progetti in architettura Janox.
 
-JXOB viene distribuito come compilato all'interno del pacchetto
-Janox in [download](www.janox.it/download.html), ma i sorgenti 
-Delphi7 sono disponibili [qui](/tvannini/JXOB).
+JXOB viene distribuito come compilato all'interno del pacchetto Janox in
+[download](www.janox.it/download.html), ma i sorgenti Delphi7 sono
+disponibili [qui](/tvannini/JXOB).
 
-JXOB è un eseguibile Windows, ma su piattaforme Linux può essere 
+JXOB è un eseguibile Windows, ma su piattaforme Linux può essere
 eseguito tramite Wine, con piene funzionalità.
 
-Per aprire Janox Open Builder eseguire il file `janox/bin/jxob.exe`
-(per Linux `wine janox/bin/jxob.exe`).
+Per aprire Janox Open Builder eseguire il file `janox/bin/jxob.exe` (per
+Linux `wine janox/bin/jxob.exe`).
 
 Una volta avviato JXOB mostrerà questa interfaccia di login:
 
@@ -21,21 +21,27 @@ Una volta avviato JXOB mostrerà questa interfaccia di login:
 Inserire nel campo il nome del proprio sviluppatore: per i dettagli
 vedere l'argomento [sviluppo](sviluppo).
 
-Effettuato il login sarà possibile accedere alle funzionalità di 
-JXOB:
+Effettuato il login sarà possibile L'interfaccia mostrerà nella
+status-bar, in basso a destra, il nome dello sviluppatore con cui è
+stato effettuato il login:
+
+![Status right](img/jxob/status-right.png)
+
+Tramite i menu in barra, in alto, sarà possibile accedere ad alcune
+funzionalità di JXOB:
 
  - [configurare l'interfaccia di sviluppo](JXOB-settings)
  - [creare un nuovo progetto](New-project)
  - [aprire un progetto recente](Recents)
 
-Una volta aperto un progetto recente o creatone uno nuovo, 
-JXOB mostrerà nella status-bar, in basso a sinistra, 
-il nome e il path dell'applicazione in sviluppo:
+Una volta aperto un progetto recente o creatone uno nuovo, JXOB mostrerà
+nella status-bar, in basso a sinistra, il nome e il path
+dell'applicazione in sviluppo:
 
 ![Status left](img/jxob/status-left.png)
 
-Tramite il menu principale ad albero sarà possibile accedere
-alla configurazione dei vari repository dell'applicazione:
+Tramite il menu principale ad albero sarà possibile accedere alla
+configurazione dei vari repository dell'applicazione:
 
 ![Main menu](img/jxob/app-tree.png)
 
@@ -47,6 +53,6 @@ Vediamo il dettaglio delle funzionalità:
     - [repository delle variabili di applicazione](App-variables)
     - [repository dei menu](App-menus)
  * Connettività:
-    - [repository dei server e dei database](App-databases) 
+    - [repository dei server e dei database](App-databases)
     - [repository delle tabelle](App-tables)
  * [Programmi:](App-programs)
