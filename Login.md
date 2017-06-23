@@ -36,8 +36,8 @@ Le tre modalità di accesso sono:
 
    L'utente, in oltre, può essere collegato ad un'area specifica in un
    contesto ASP e quindi limitato automaticamente ad un sottoinsieme dei 
-   dati, in base al proprio ASP-ID (Per i dettagli vedi [ASP
-   (Application Service Provider)](asp)).
+   dati, in base al proprio ASP-ID (Per i dettagli vedi [ASP -
+   Application Service Provider](asp)).
 
    L'utente validato sarà utilizzato per tutte le attività, nei limiti
    dei [ruoli e diritti](granting) assegnati all'utente e delle
@@ -51,7 +51,7 @@ Le tre modalità di accesso sono:
 
    Per ogni applicazione viene automaticamente creata una figura di
    amministrazione. L'accesso come amministratore si ottiene effettuando 
-   il login con l nome utente `root`. L'utente `root` viene inizialmente 
+   il login col nome utente `root`. L'utente `root` viene inizialmente 
    creato senza password ma sarà possibile impostarne una al primo
    accesso o ad ogni successivo accesso di amministrazione.
 
