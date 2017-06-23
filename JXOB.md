@@ -27,8 +27,8 @@ stato effettuato il login:
 
 ![Status right](img/jxob/status-right.png)
 
-Tramite i menu in barra, in alto, sarà possibile accedere ad alcune
-funzionalità di JXOB:
+Dalla pagina mostrata e tramite i menu in barra (in alto) sarà 
+possibile accedere a queste funzionalità di JXOB:
 
  - [configurare l'interfaccia di sviluppo](JXOB-settings)
  - [creare un nuovo progetto](New-project)
