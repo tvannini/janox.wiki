@@ -17,7 +17,7 @@ La console ha due usi principali:
    riducibile e spostabile, per l'output delle funzioni specifiche di
    sviluppo: vedi la documentazione relativa alle funzioni
    [o2log()](http://www.janox.it/doc/reference/o2log.html) e
-   [o2sql_trace()](http://www.janox.it/doc/reference/o2log.html);
+   [o2sql_trace()](http://www.janox.it/doc/reference/o2sqltrace.html);
 
  - accedere alle funzioni specifiche della console, per la consultazione
    dello stato di sessione e del programma in esecuzione.
