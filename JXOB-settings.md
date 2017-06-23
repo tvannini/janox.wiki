@@ -31,3 +31,20 @@ premendo la combinazione di tasti `CTRL+P`.
 
 ![Settings](img/jxob/settings.png)
 
+L'interfaccia di *Settings* mostra in alto il file INI in uso.
+
+ - *Default developer*: è il nome dello sviluppatore da mostrare come
+   preimpostato nella pagina di [login](JXOB-login).
+
+ - *Janox runtime*: è il file della runtime Janox
+   `janox/jxrnt/jxrnt.php`: in una installazione standard della 
+   struttura delle directory Janox non sarà necessario impostare 
+   questo parametro, perché il corretto path del file verrà determinato 
+   dalla posizione dell'eseguibile JXOB stesso.
+
+   NOTA: Su piattaforme Linux, a meno che non sia stata eseguita una 
+         installazione completa dell'intera gerarchia `janox` sotto Wine,
+         sarà necessario indicare questo parametro: utilizzare una 
+         mappatura del tipo `J:` -> `[path-to]/janox` e, ad esempio, un 
+         path come `J:/jxrnt/jxrnt.php`.
+
