@@ -21,7 +21,7 @@ Una volta avviato JXOB mostrerà questa interfaccia di login:
 Inserire nel campo il nome del proprio sviluppatore: per i dettagli
 vedere l'argomento [sviluppo](sviluppo).
 
-Effettuato il login sarà possibile L'interfaccia mostrerà nella
+Dopo aver premuto il pulsante "Start", l'interfaccia mostrerà nella
 status-bar, in basso a destra, il nome dello sviluppatore con cui è
 stato effettuato il login:
 
