@@ -38,14 +38,17 @@ barra (in alto) sarà possibile accedere a queste funzionalità di JXOB:
  - [creare un nuovo progetto](New-project)
  - [aprire un progetto recente](Recents)
 
+### Applicazione
+
 Una volta aperto un progetto recente o creatone uno nuovo, JXOB mostrerà
 nella status-bar, in basso a sinistra, il nome e il path
 dell'applicazione in sviluppo:
 
 ![Status left](img/jxob/status-left.png)
 
-Tramite il menu principale ad albero sarà possibile accedere alla
-configurazione dei vari repository dell'applicazione:
+In oltre JXOB mostrerà il menu principale ad albero, tramite il quale 
+sarà possibile accedere alla configurazione dei vari repository 
+dell'applicazione:
 
 ![Main menu](img/jxob/app-tree.png)
 
