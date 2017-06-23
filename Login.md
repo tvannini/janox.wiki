@@ -76,7 +76,7 @@ Le tre modalità di accesso sono:
    [sotto](#parametri)).
 
    Per abilitare uno sviluppatore in una piattaforma occorre aggiungerlo 
-   nel file `janox/jxrn/developers` dove è possibile anche assegnargli
+   nel file `janox/jxrnt/developers` dove è possibile anche assegnargli
    una password, comunemente detta "key", per distinguerla dalla
    password dell'utente.
 
