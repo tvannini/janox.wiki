@@ -205,7 +205,9 @@ Oltre ai parametri descritti sopra sarà possibile indicare queste
 opzioni:
 
  * "Clear password" nella sezione "Credentials": serve a forzare il
-   passaggio in chiaro (non MD5) della password utente.
+   passaggio in chiaro (non MD5) della password utente, per le 
+   validazioni di tipo LDAP (vedi l'argomento 
+   [validazione](Validazione));
 
  * "DB log" nella sezione "Development": serve ad iniziare una sessione
    di sviluppo con il database tracing delle query attivo.
