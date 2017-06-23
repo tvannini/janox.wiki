@@ -10,6 +10,8 @@ Di default JXOB legge la propria configurazione dal file
 
  - diversa indicazione di file di configurazione (vedi sotto).
 
+### Indicazione del file di configurazione
+
 È possibile passare all'eseguibile di JXOB il file di configurazione da
 utilizzare, come parametro.
 
