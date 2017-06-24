@@ -40,29 +40,29 @@ permette di configurare questi parametri generali:
    preimpostato nella pagina di [login](JXOB-login).
 
  - *Janox runtime*: è il file della runtime Janox
-   `janox/jxrnt/jxrnt.php`: in una installazione standard della 
-   struttura delle directory Janox non sarà necessario impostare 
-   questo parametro, perché il corretto path del file verrà determinato 
-   dalla posizione dell'eseguibile JXOB stesso.
+   `janox/jxrnt/jxrnt.php`: in una installazione standard della
+   struttura delle directory Janox non sarà necessario impostare questo
+   parametro, perché il corretto path del file verrà determinato dalla
+   posizione dell'eseguibile JXOB stesso.
 
-   NOTA: Su piattaforme Linux, a meno che non sia stata eseguita una 
-         installazione completa dell'intera gerarchia `janox` sotto Wine,
-         sarà necessario indicare questo parametro: utilizzare una 
-         mappatura del tipo `J:` -> `[path-to]/janox` e, ad esempio, un 
+   NOTA: Su piattaforme Linux, a meno che non sia stata eseguita una
+         installazione completa dell'intera gerarchia `janox` sotto
+         Wine, sarà necessario indicare questo parametro: utilizzare una
+         mappatura del tipo `J:` -> `[path-to]/janox` e, ad esempio, un
          path come `J:/jxrnt/jxrnt.php`.
 
- - *Temporary folder*: cartella in cui creare i file temporanei e 
-   personali dello sviluppatore. A meno di particolari esigenze, 
-   non sarà necessario impostare questo parametro, perché JXOB userà
-   la cartella temporanea di default per l'utente nel sistema in uso.
+ - *Temporary folder*: cartella in cui creare i file temporanei e
+   personali dello sviluppatore. A meno di particolari esigenze, non
+   sarà necessario impostare questo parametro, perché JXOB userà la
+   cartella temporanea di default per l'utente nel sistema in uso.
 
- - *Design report executable*: path all'eseguibile di ReportManager 
-   per l'editing dei template di stampa. Questo parametro aiuta 
-   l'integrazione dell'editor in caso si utilizzino stampe tramite 
+ - *Design report executable*: path all'eseguibile di ReportManager per
+   l'editing dei template di stampa. Questo parametro aiuta
+   l'integrazione dell'editor in caso si utilizzino stampe tramite
    ReportManager (vedi [stampe](Stampe)).
 
- - Flag *Integrate external CVS*: questo flag, quando abilitato, 
-   integra l'utilizzo di strumenti esterni di *versioning*, come 
-   *CVS* o *Git*, per la gestione dello sviluppo concorrente.
-   
+ - *Integrate external CVS*: questo flag, quando abilitato, integra
+   l'utilizzo di strumenti esterni di *versioning*, come *CVS* o *Git*,
+   per la gestione dello sviluppo concorrente.
+
    Per maggiori dettagli vedi l'argomento [CVS](CVS).
