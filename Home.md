@@ -21,6 +21,10 @@ la community Janox, allora visita il nostro sito
  - [L'applicazione Demo](Demo)
  - [Sviluppo](Sviluppo)
     * [Console di sviluppo](Console-sviluppo)
+ - [JXOB - Janox Open Builder](JXOB)
+    * [Configurazione](JXOB-settings)
+    * [Creazione nuovo progetto](New-project)
+    * [Aprire un progetto recente](Recents)
 
 ### Appendici
 
@@ -35,4 +39,6 @@ la community Janox, allora visita il nostro sito
    sviluppo](http://www.janox.it/doc/guide/index.html) Testo
    introduttivo allo sviluppo di applicazioni Janox, un po' vecchio ma
    ancora ampiamente efficace per le prime esperienze
+ - [Sorgenti di JXOB](/tvannini/JXOB)
+ - [Migrazione da o2Generator](Migrazione-generator)
 
