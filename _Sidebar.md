@@ -26,3 +26,6 @@
 
 [Introduzione allo sviluppo](http://www.janox.it/doc/guide/index.html)
 
+[Sorgenti di JXOB](/tvannini/JXOB)
+
+[Migrazione da o2Generator](Migrazione-generator)
