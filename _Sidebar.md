@@ -14,6 +14,7 @@
 [JXOB - Janox Open Builder](JXOB)
  - [Configurazione](JXOB-settings)
  - [Creazione nuovo progetto](New-project)
+ - [aprire un progetto esistente](Open-project)
  - [Aprire un progetto recente](Recents)
 
 # 
