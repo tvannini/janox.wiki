@@ -36,6 +36,7 @@ barra (in alto) sarà possibile accedere a queste funzionalità di JXOB:
 
  - [configurare l'interfaccia di sviluppo](JXOB-settings)
  - [creare un nuovo progetto](New-project)
+ - [aprire un progetto esistente](Open-project)
  - [aprire un progetto recente](Recents)
 
 ### Applicazione
