@@ -47,7 +47,7 @@ dell'applicazione in sviluppo:
 
 ![Status left](img/jxob/status-left.png)
 
-In oltre JXOB mostrerà il menu principale ad albero, tramite il quale 
+Inoltre JXOB mostrerà il menu principale ad albero, tramite il quale 
 sarà possibile accedere alla configurazione dei vari repository 
 dell'applicazione:
 
