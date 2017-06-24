@@ -15,7 +15,7 @@
  - [Configurazione](JXOB-settings)
  - [Creazione nuovo progetto](New-project)
  - [Aprire un progetto esistente](Open-project)
- - [Aprire un progetto recente](Recents)
+ - [Riaprire un progetto recente](Recents)
 
 # 
 
