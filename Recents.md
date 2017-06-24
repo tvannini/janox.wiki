@@ -1,5 +1,5 @@
-Aprire un progetto recente
---------------------------
+Riaprire un progetto recente
+----------------------------
 
 Una volta eseguito il [login a JXOB](JXOB#login) l'interfaccia 
 di sviluppo mostrerà l'elenco dei progetti aperti recentemente:
