@@ -22,3 +22,6 @@ Per creare un nuovo progetto inserire:
    `janox/projects/myapp`, verrà creato il main file dell'applicazione
    `janox/projects/myapp/htdocs/myapp.php` (vedi il dettaglio della [cartella 
    di applicazione](App-struttura)).
+
+Premendo il pulsante "Generate" la nuova applicazione verrà creata nella 
+cartella indicata come *Root directory* ed aperta in sviluppo in [JXOB](JXOB).
