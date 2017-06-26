@@ -38,7 +38,7 @@ Le proprietà presenti sulla pagina sono:
 
    È il nome del menu da mostrare come barra del menu principale
    dell'applicazione. Sarà possibile impostare il menu anche in maniera
-   programmatica tramite l'istruzione `set-menu.
+   programmatica tramite l'istruzione `set-menu`.
 
 
  - #### Validazione
