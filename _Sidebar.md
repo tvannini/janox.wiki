@@ -17,7 +17,7 @@
  - [Aprire un progetto esistente](Open-project)
  - [Riaprire un progetto recente](Recents)
  - [Proprietà dell'applicazione](App-properties)
- - [Repository dei modelli di dati](App-data-models)
+ - [Modelli di dati](App-data-models)
 
 # 
 
