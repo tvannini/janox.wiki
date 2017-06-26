@@ -48,12 +48,12 @@ dell'applicazione in sviluppo:
 ![Status left](img/jxob/status-left.png)
 
 Inoltre JXOB mostrerà il menu principale ad albero, tramite il quale 
-sarà possibile accedere alla configurazione dei vari repository 
-dell'applicazione:
+sarà possibile accedere alla configurazione dei repository e alle 
+funzionalità dell'applicazione:
 
 ![Main menu](img/jxob/app-tree.png)
 
-Vediamo il dettaglio delle funzionalità:
+Vediamo il dettaglio del menu ad albero:
 
  * Impostazioni generali dell'applicazione:
     - [proprietà dell'applicazione](App-properties)
