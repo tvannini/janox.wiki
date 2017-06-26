@@ -57,7 +57,7 @@ Vediamo il dettaglio delle funzionalità:
 
  * Impostazioni generali dell'applicazione:
     - [proprietà dell'applicazione](App-properties)
-    - [repository dei modelli di dato](App-data-models)
+    - [repository dei modelli di dati](App-data-models)
     - [repository delle variabili di applicazione](App-variables)
     - [repository dei menu](App-menus)
  * Connettività:
