@@ -18,6 +18,7 @@
  - [Riaprire un progetto recente](Recents)
  - [Proprietà dell'applicazione](App-properties)
  - [Modelli di dati](App-data-models)
+ - [Variabili di applicazione](App-variables)
 
 # 
 
