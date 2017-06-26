@@ -55,12 +55,19 @@ funzionalità dell'applicazione:
 
 Vediamo il dettaglio del menu ad albero:
 
- * Impostazioni generali dell'applicazione:
-    - [proprietà dell'applicazione](App-properties)
-    - [repository dei modelli di dati](App-data-models)
-    - [repository delle variabili di applicazione](App-variables)
-    - [repository dei menu](App-menus)
- * Connettività:
+ * ![App](/tvannini/jxob/blob/master/interface_imgs/app.bmp) 
+   Impostazioni generali dell'applicazione:
+    - ![AppProperties](/tvannini/jxob/blob/master/interface_imgs/properties.bmp)
+      [proprietà dell'applicazione](App-properties)
+    - ![Models](/tvannini/jxob/blob/master/interface_imgs/datatypes.bmp)
+      [repository dei modelli di dati](App-data-models)
+    - ![Variables](/tvannini/jxob/blob/master/interface_imgs/variables.bmp)
+      [repository delle variabili di applicazione](App-variables)
+    - ![Menus](/tvannini/jxob/blob/master/interface_imgs/menu.bmp)
+      [repository dei menu](App-menus)
+ * ![Connectivity](/tvannini/jxob/blob/master/interface_imgs/connectivity.bmp)
+   Connettività:
     - [repository dei server e dei database](App-databases)
     - [repository delle tabelle](App-tables)
- * [Programmi:](App-programs)
+ * ![Prgs](/tvannini/jxob/blob/master/interface_imgs/prgs.bmp)
+   [Programmi:](App-programs)
