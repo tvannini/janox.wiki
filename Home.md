@@ -1,6 +1,8 @@
 Benvenuto in Janox wiki
 -----------------------
 
+<center>![Janox](http://www.janox.it/images/j.png)</center>
+
 Qui potrai trovare documentazioni, informazioni ed articoli su 
 funzionalità specifiche di Janox.
 
