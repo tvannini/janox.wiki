@@ -65,7 +65,7 @@ Le proprietà presenti sulla pagina sono:
       applicazioni che vogliano mostrare un back-end dietro validazione
       ed un front-end ad eccesso pubblico.
 
-   Per ulteriori dettagli vedere gli argomenti [accedere alla
+   Per ulteriori dettagli vedere gli argomenti [accedere alle
    applicazioni](Login) e [validazione](Validazione).
 
 
