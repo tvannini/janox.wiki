@@ -3,8 +3,6 @@ Benvenuto in Janox wiki
 
 ![Janox](http://www.janox.it/images/j.png)
 
-#
-
 Qui potrai trovare documentazioni, informazioni ed articoli su 
 funzionalità specifiche di Janox.
 
@@ -16,6 +14,7 @@ Se invece stai cercando informazioni sulle attività, i servizi o
 la community Janox, allora visita il nostro sito 
 [www.janox.it](http://www.janox.it).
 
+#
 
 ### Indice
 
