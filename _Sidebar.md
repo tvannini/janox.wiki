@@ -16,6 +16,7 @@
  - [Creazione nuovo progetto](New-project)
  - [Aprire un progetto esistente](Open-project)
  - [Riaprire un progetto recente](Recents)
+ - [Proprietà dell'applicazione](App-properties)
 
 # 
 
