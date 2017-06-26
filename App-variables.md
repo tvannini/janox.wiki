@@ -18,3 +18,15 @@ argomento delle funzioni di valore, come
 
 Le variabili di applicazione equivalgono allo scope `$_SESSION` di PHP.
 
+Per ogni variabile di applicazione definire:
+
+ - #### Nome della variabile
+   
+   È il nome univoco della variabile di applicazione con cui sarà
+   possibile riferirsi nei programmi.
+
+
+ - #### Modello di dati
+
+   È il nome logico, o *alias*, di un modello di dati definito nel 
+   [repository dei modelli di dati](App-data-models).
