@@ -13,9 +13,8 @@ Sviluppo in architettura Janox
 
 ### Accedere in sviluppo ad una applicazione
 
-#### [Sessione di sviluppo](Login#accesso-di-sviluppo)
+ - #### [Sessione di sviluppo](Login#accesso-di-sviluppo)
 
+ - ### Strumenti client di sviluppo
 
-### Strumenti client di sviluppo
-
-#### [La console](Console-sviluppo)
+    - #### [La console](Console-sviluppo)
