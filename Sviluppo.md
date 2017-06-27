@@ -1,9 +1,9 @@
-Sviluppo di applicazioni Janox
+Sviluppo in architettura Janox
 ==============================
 
 ### Sviluppo concorrente in Janox
 
-#### [Argomento](#)
+#### [CVS](CVS)
 
 
 ### L'interfaccia di sviluppo Janox Open Builder
