@@ -81,7 +81,7 @@ parametri:
    (vedi sotto).
 
 
-### Creazione nuovo elemento
+### Creazione di un nuovo elemento
 
 Per poter creare un nuovo elemento è necessario selezionare un elemento
 di tipo *menu*, perché è l'unica tipologia che consente la presenza di
