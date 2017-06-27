@@ -4,9 +4,9 @@ Variabili di applicazione
 Selezionando dal menu ad albero del progetto la pagina 
 
  - ![App](/tvannini/jxob/blob/master/interface_imgs/app.bmp) 
-   "Application"
+   Application
     - ![Variables](/tvannini/jxob/blob/master/interface_imgs/variables.bmp)
-      "Variables" 
+      Variables
 
 l'interfaccia mostrerà il repository delle variabili di applicazione:
 
