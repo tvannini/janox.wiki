@@ -2,10 +2,13 @@ Proprietà dell'applicazione
 ---------------------------
 
 Selezionando dal menu ad albero del progetto la pagina 
-![App](/tvannini/jxob/blob/master/interface_imgs/app.bmp) 
-"Applications" > 
-![AppProperties](/tvannini/jxob/blob/master/interface_imgs/properties.bmp)
-"Properties" l'interfaccia mostrerà le proprietà dell'applicazione:
+
+ - ![App](/tvannini/jxob/blob/master/interface_imgs/app.bmp) 
+   "Applications"
+    - ![AppProperties](/tvannini/jxob/blob/master/interface_imgs/properties.bmp)
+      "Properties" 
+
+l'interfaccia mostrerà le proprietà dell'applicazione:
 
 ![Properties](img/jxob/app-prop.png)
 
