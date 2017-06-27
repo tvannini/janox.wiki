@@ -4,9 +4,9 @@ Modelli di dati
 Selezionando dal menu ad albero del progetto la pagina 
 
  - ![App](/tvannini/jxob/blob/master/interface_imgs/app.bmp) 
-   "Application"
+   Application
     - ![Models](/tvannini/jxob/blob/master/interface_imgs/datatypes.bmp)
-      "Data models"
+      Data models
 
 l'interfaccia mostrerà il repository dei modelli di dati:
 
