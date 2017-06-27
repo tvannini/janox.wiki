@@ -56,7 +56,7 @@ funzionalità dell'applicazione:
 > Attenzione: prima di poter procedere al dettaglio delle funzionalità
 > di una applicazione è necessario aver consultato la documentazione
 > relativa allo [sviluppo](Sviluppo) ed in particolare ai criteri di
-> [sviluppo condiviso](CVS) in Jnoax.
+> [sviluppo concorrente](CVS) in Jnoax.
 
 Vediamo il dettaglio del menu ad albero:
 
