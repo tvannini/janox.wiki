@@ -67,7 +67,9 @@ Vediamo il dettaglio del menu ad albero:
       [repository dei menu](App-menus)
  * ![Connectivity](/tvannini/jxob/blob/master/interface_imgs/connectivity.bmp)
    Connettività:
-    - [repository dei server e dei database](App-databases)
-    - [repository delle tabelle](App-tables)
+    - ![Databases](/tvannini/jxob/blob/master/interface_imgs/db.bmp)
+      [repository dei server e dei database](App-databases)
+    - ![Tables](/tvannini/jxob/blob/master/interface_imgs/tables.bmp)
+      [repository delle tabelle](App-tables)
  * ![Prgs](/tvannini/jxob/blob/master/interface_imgs/prgs.bmp)
    [Programmi:](App-programs)
