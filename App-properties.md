@@ -4,9 +4,9 @@ Proprietà dell'applicazione
 Selezionando dal menu ad albero del progetto la pagina 
 
  - ![App](/tvannini/jxob/blob/master/interface_imgs/app.bmp) 
-   "Applications"
+   Applications
     - ![AppProperties](/tvannini/jxob/blob/master/interface_imgs/properties.bmp)
-      "Properties" 
+      Properties
 
 l'interfaccia mostrerà le proprietà dell'applicazione:
 
