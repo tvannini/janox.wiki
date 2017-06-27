@@ -23,7 +23,7 @@
  - [Proprietà dell'applicazione](App-properties)
  - [Modelli di dati](App-data-models)
  - [Variabili di applicazione](App-variables)
- - [repository dei menu](App-menus)
+ - [Menu](App-menus)
 
 # 
 
