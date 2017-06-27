@@ -47,7 +47,8 @@ parametri:
       uno stesso menu.
 
     - *Programma*: l'elemento sarà attivo e si comporterà come una
-      chiamata esecutiva al programma indicato (vedi sotto).
+      chiamata esecutiva al [programma](App-programs) indicato (vedi
+      sotto).
 
 
  - #### Valore
@@ -58,9 +59,9 @@ parametri:
     - *URL*: permette di inserire l'indirizzo a cui far navigare il
       browser;
 
-    - *Program*: premere F5 per selezionare uno dei programmi di
-      applicazione: al click sull'elemento del menu verrà eseguito il
-      programma indicato.
+    - *Program*: premere F5 per selezionare uno dei
+      [programmi](App-programs) di applicazione: al click sull'elemento
+      del menu verrà eseguito il programma indicato.
 
 
  - #### Icona
