@@ -1,5 +1,5 @@
 Sviluppo in architettura Janox
-==============================
+------------------------------
 
 ### Sviluppo concorrente in Janox
 
