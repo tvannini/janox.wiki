@@ -20,10 +20,14 @@
  - [Creazione nuovo progetto](New-project)
  - [Aprire un progetto esistente](Open-project)
  - [Riaprire un progetto recente](Recents)
- - [Proprietà dell'applicazione](App-properties)
- - [Modelli di dati](App-data-models)
- - [Variabili di applicazione](App-variables)
- - [Menu](App-menus)
+ - ![AppProperties](/tvannini/jxob/blob/master/interface_imgs/properties.bmp)
+   [proprietà dell'applicazione](App-properties)
+ - ![Models](/tvannini/jxob/blob/master/interface_imgs/datatypes.bmp)
+   [repository dei modelli di dati](App-data-models)
+ - ![Variables](/tvannini/jxob/blob/master/interface_imgs/variables.bmp)
+   [repository delle variabili di applicazione](App-variables)
+ - ![Menus](/tvannini/jxob/blob/master/interface_imgs/menu.bmp)
+   [repository dei menu](App-menus)
 
 # 
 
