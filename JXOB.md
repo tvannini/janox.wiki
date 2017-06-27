@@ -47,15 +47,20 @@ dell'applicazione in sviluppo:
 
 ![Status left](img/jxob/status-left.png)
 
-Inoltre JXOB mostrerà il menu principale ad albero, tramite il quale 
-sarà possibile accedere alla configurazione dei repository e alle 
+Inoltre JXOB mostrerà il menu principale ad albero, tramite il quale
+sarà possibile accedere alla configurazione dei repository e alle
 funzionalità dell'applicazione:
 
 ![Main menu](img/jxob/app-tree.png)
 
+> Attenzione: prima di poter procedere al dettaglio delle funzionalità
+> di una applicazione è necessario aver consultato la documentazione
+> relativa allo [sviluppo](Sviluppo) ed in particolare ai criteri di
+> [sviluppo condiviso](CVS) in Jnoax.
+
 Vediamo il dettaglio del menu ad albero:
 
- * ![App](/tvannini/jxob/blob/master/interface_imgs/app.bmp) 
+ * ![App](/tvannini/jxob/blob/master/interface_imgs/app.bmp)
    Impostazioni generali dell'applicazione:
     - ![AppProperties](/tvannini/jxob/blob/master/interface_imgs/properties.bmp)
       [proprietà dell'applicazione](App-properties)
