@@ -47,7 +47,7 @@ parametri:
     - *Separatore*: l'elemento verrà mostrato come un linea di
       separazione (orizzontale o verticale, a seconda che compaia nella
       barra dei menu o in un sotto-menu) e non sarà attivo. L'elemento
-      *separatore* è utile per raggruppare verti elementi all'interno di
+      *separatore* è utile per raggruppare vari elementi all'interno di
       uno stesso menu.
 
     - *Programma*: l'elemento sarà attivo e si comporterà come una
