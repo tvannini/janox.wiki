@@ -41,7 +41,8 @@ parametri:
 
     - *URL*: l'elemento si comporterà come un link e permetterà di
       mettere a menu indirizzi esterni all'applicazione. Vedi anche la
-      funzione
+      funzione 
+      [o2app_logout()](http://www.janox.it/doc/reference/o2app_logout.html)
 
     - *Separatore*: l'elemento verrà mostrato come un linea di
       separazione (orizzontale o verticale, a seconda che compaia nella
