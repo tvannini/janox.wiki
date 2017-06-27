@@ -27,7 +27,12 @@ la community Janox, allora visita il nostro sito
  - [JXOB - Janox Open Builder](JXOB)
     * [Configurazione](JXOB-settings)
     * [Creazione nuovo progetto](New-project)
-    * [Aprire un progetto recente](Recents)
+    * [Aprire un progetto esistente](Open-project)
+    * [Riaprire un progetto recente](Recents)
+    * [Proprietà dell'applicazione](App-properties)
+    * [Modelli di dati](App-data-models)
+    * [Variabili di applicazione](App-variables)
+    * [Menu](App-menus)
 
 ### Appendici
 
