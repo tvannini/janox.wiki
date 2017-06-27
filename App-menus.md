@@ -2,10 +2,13 @@ Menu dell'applicazione
 ----------------------
 
 Selezionando dal menu ad albero del progetto la pagina
-![App](/tvannini/jxob/blob/master/interface_imgs/app.bmp)
-"Application" >
-![Menu](/tvannini/jxob/blob/master/interface_imgs/menu.bmp)
-"Menu" l'interfaccia mostrerà il repository dei menu di applicazione:
+
+ - ![App](/tvannini/jxob/blob/master/interface_imgs/app.bmp)
+   Application
+    - ![Menu](/tvannini/jxob/blob/master/interface_imgs/menu.bmp)
+      Menu 
+
+l'interfaccia mostrerà il repository dei menu di applicazione:
 
 ![Menus](img/jxob/app-menu.png)
 
