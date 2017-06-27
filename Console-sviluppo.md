@@ -1,5 +1,5 @@
 Strumenti client di sviluppo: la console
-========================================
+----------------------------------------
 
 Quando si accede ad una sessione in sviluppo (vedi [accesso di
 sviluppo](Login#accesso-di-sviluppo)) si vedrà nell'angolo in basso a
