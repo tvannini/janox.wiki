@@ -27,7 +27,6 @@
 
 # 
 
-Appendici:
  - [Cartella di runtime](JXRNT-struttura)
  - [Cartella applicazione](app-struttura)
  - [Functions reference](http://www.janox.it/doc/reference/index.html)
