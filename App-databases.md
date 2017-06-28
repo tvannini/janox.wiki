@@ -150,8 +150,11 @@ Questi i parametri definibili per i database:
    Premere F5 per scegliere dall'elenco.
 
 
- 
  - #### Nome fisico
+
+   È il nome fisico del database sul server. Per alcuni *engine*, come 
+   *Postgres*, deve coincidere con il `dbname` indicato in stringa di 
+   connessione ([*host*](#nome-fisico)).
 
  - #### Schema
 
