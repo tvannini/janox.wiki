@@ -99,7 +99,7 @@ l'applicazione. Questi i parametri definibili per i server:
    dell'*application server* durante fasi elaborative batch su dataset molto
    ampi.
 
-   Purtroppo è impossibile dire quale sia il corretto valore di *data chunk*
+   Purtroppo è impossibile dire quale sia il corretto valore di *chunk size*
    perché dipende strettamente da molti parametri, variabili da installazione 
    ad installazione: RAM disponibile, natura dei programmi, numero di sessioni 
    contemporaneamente servite, esigenze specifiche (priorità di attività,
