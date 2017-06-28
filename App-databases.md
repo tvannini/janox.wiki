@@ -116,3 +116,4 @@ l'applicazione. Questi i parametri definibili per i server:
    con [validazione obbligatoria](App-properties#validazione).
 
    
+### Database
