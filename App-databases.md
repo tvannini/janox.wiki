@@ -26,10 +26,11 @@ l'applicazione. Questi i parametri definibili per i server:
    È il nome logico, o *alias*, con cui sarà possibile riferirsi al
    server nella definizione dei database (vedi [sotto](#Database)) e
    nelle funzioni che richiedono il nome di un server come parametro
-   ([o2db_engine()](http://www.janox.it/doc/reference/o2db_engine.html),
-   [o2db_tables()](http://www.janox.it/doc/reference/o2db_tables.html),
-   [o2db_fkeys_seton()](http://www.janox.it/doc/reference/o2db_fkeys_seton.html),
+   ([o2dbs_execute()](http://www.janox.it/doc/reference/o2dbs_execute.html),
+   [o2dbs_query()](http://www.janox.it/doc/reference/o2dbs_query.html),
+   [o2dbs_commit()](http://www.janox.it/doc/reference/o2dbs_commit.html),
    ecc...).
+
 
  - #### Engine
 
@@ -117,3 +118,39 @@ l'applicazione. Questi i parametri definibili per i server:
 
    
 ### Database
+
+I database servono a due scopi principali:
+
+ 1. identificare un database fisico di un server piuttosto che un altro;
+
+ 2. raggruppare sotto uno stesso database *logico* un gruppo di tabelle o di
+    funzionalità.
+
+    Se, ad esempio, gestiamo un gruppo di tabelle di terze parti, che non devono 
+    essere modificate dall'applicazione Janox, possiamo creare un database specifico
+    con il flag "Modifica tabelle" a `False` (vedi sotto), anche se poi, queste 
+    tabelle, saranno su uno stesso database fisico di altre dell'applicazione.
+
+Questi i parametri definibili per i database:
+
+ - #### Nome
+
+   È il nome logico, o *alias*, con cui sarà possibile riferirsi al
+   database nella definizione delle [tabelle](App-tables) e
+   nelle funzioni che richiedono il nome di un database come parametro
+   ([o2db_engine()](http://www.janox.it/doc/reference/o2db_engine.html),
+   [o2db_tables()](http://www.janox.it/doc/reference/o2db_tables.html),
+   [o2db_fkeys_seton()](http://www.janox.it/doc/reference/o2db_fkeys_seton.html),
+   ecc...).
+
+
+ - #### Server
+
+ - #### Nome fisico
+
+ - #### Schema
+
+ - #### *ASP*
+
+ - #### Modifica tabelle
+
