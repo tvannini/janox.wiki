@@ -94,7 +94,7 @@ l'applicazione. Questi i parametri definibili per i server:
    size* definisce il numero dei record recuperati per ogni *pagina* di
    dataset, secondo la formula:
 
-      chunk-size / record-len
+      `chunk-size / record-len`
 
    Il *chunk size* serve principalmente a limitare l'utilizzo di RAM da parte
    dell'*application server* durante fasi elaborative batch su dataset molto
@@ -156,9 +156,71 @@ Questi i parametri definibili per i database:
    *Postgres*, deve coincidere con il `dbname` indicato in stringa di 
    connessione ([*host*](#nome-fisico)).
 
+
  - #### Schema
 
+   Impostare lo *schema* da utilizzare per il database. Per alcuni database,
+   come MSSql, corrisponde al parametro *owner*.
+
+   Per Postgres il default è `public`, per MSSQL è `dbo`. In Oracle lo schema
+   di default è impostato al nome dell'[utente](#utente) con cui viene 
+   effettuata la connessione. In SQLite questo parametro viene ignorato.
+
+
  - #### *ASP*
+
+   Imposta la modalità di ASP da utilizzare per questo database. Quando
+   la modalità ASP è attiva per un database i dati contenuti nelle tabelle
+   del db verranno suddivisi in contesti isolati in base al codice di ASP 
+   (ASP-ID) in uso.
+
+   Questa modalità permette di servire più contesti di dati con una stessa
+   installazione di applicazione. Per maggiori dettagli vedere la 
+   documentazione relativa all'argomento [ASP](ASP).
+
+   La modalità  può essere scelta dal combo-box fra questi valori:
+ 
+    - *Nessuno*
+     
+      Nessuna modalità ASP impostata per il database: il contesto dei dati
+      delle tabelle contenute nel db sarà unico, indipendentemente dall'ASP-ID
+      impostato in sessione.
+
+    - *Colonna*
+
+      Permette di servire più contesti di dati da una stessa tabella. 
+
+      Quando una tabella viene creata in un db con questa modalità ASP, alla 
+      tabella viene aggiunta una colonna, che conterrà, per ogni record, il 
+      valore di ASP-ID. 
+
+      La colonna verrà aggiunta in prima posizione anche in tutte le chiavi 
+      definite, di modo da mantenere il valore di ASP-ID trasparente rispetto 
+      ai criteri di univocità definiti in tabella. 
+
+      In tutte le query eseguite sulla tabella verrà aggiunto il valore di 
+      ASP-ID impostato, nelle clausole *WHERE*, nei valori di *INSERT*, 
+      ecc...
+      
+
+    - *Schema*
+
+      Permette di servire più contesti di dati da uno stesso database, 
+      differenziando per *schema*. 
+    
+      Questa modalità è particolarmente utile su database server come 
+      Postgres o Oracle che non consentono di eseguire *query join* 
+      fra database diversi.
+
+     
+    - *Database*
+
+      Permette di servire più contesti di dati da database diversi.
+
+      Questa modalità è particolarmente indicata per database server
+      come MSSql o MySql, che consentono di utilizzare più database
+      in una stessa connessione. 
+
 
  - #### Modifica tabelle
 
