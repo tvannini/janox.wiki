@@ -83,4 +83,23 @@ l'applicazione. Questi i parametri definibili per i server:
    È la password associata all'utente fornito per la connessione al 
    server.
 
+
  - #### *Chunk size* dei dati
+   
+   Il *chunk size* è un parametro che regola la quantità di dati scambiati
+   fra il server di database e la runtime Janox.
+
+   Janox utilizza un sistema di paginazione per l'accesso ai dati: il *chunk
+   size* definisce il numero dei record recuperati per ogni *pagina* di
+   dataset, secondo la formula:
+
+      chunk-size / record-len
+
+   Il *chunk size* serve principalmente a limitare l'utilizzo di RAM da parte
+   dell'*application server* durante fasi elaborative batch su dataset molto
+   ampi.
+
+   Il valore di default è `65535`. Un buon valore di riferimento, per 
+   situazioni effettive di produzione, è di circa `2.000.000` (due milioni).
+
+   
