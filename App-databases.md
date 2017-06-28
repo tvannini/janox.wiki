@@ -146,6 +146,11 @@ Questi i parametri definibili per i database:
 
  - #### Server
 
+   È il nome logico, o *alias*, di uno dei [server](#server) definiti. 
+   Premere F5 per scegliere dall'elenco.
+
+
+ 
  - #### Nome fisico
 
  - #### Schema
