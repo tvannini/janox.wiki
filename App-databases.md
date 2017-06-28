@@ -80,5 +80,7 @@ l'applicazione. Questi i parametri definibili per i server:
 
  - #### Password
 
-   È la password associata all'utente fornito per connessione al server.
+   È la password associata all'utente fornito per la connessione al 
+   server.
 
+ - #### *Chunk size* dei dati
