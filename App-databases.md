@@ -99,7 +99,20 @@ l'applicazione. Questi i parametri definibili per i server:
    dell'*application server* durante fasi elaborative batch su dataset molto
    ampi.
 
-   Il valore di default è `65535`. Un buon valore di riferimento, per 
-   situazioni effettive di produzione, è di circa `2.000.000` (due milioni).
+   Purtroppo è impossibile dire quale sia il corretto valore di *data chunk*
+   perché dipende strettamente da molti parametri, variabili da installazione 
+   ad installazione: RAM disponibile, natura dei programmi, numero di sessioni 
+   contemporaneamente servite, esigenze specifiche (priorità di attività,
+   disponibilità operativa, orari di esecuzione, ...), ecc...
+
+   Una corretta determinazione del *data chunk* richiede necessariamente un 
+   approccio empirico e un raffinamento dei valori sulla base delle risposte
+   di sistema.
+
+   Per una indicazione *molto* grossolana, ma che può servire come riferimento 
+   iniziale per una corretta determinazione del valore di sistema, possiamo
+   identificare due valori: il valore di default (`65535`) per applicazioni 
+   [senza validazione](App-properties#validazione) e `2.000.000` per applicazioni
+   con [validazione obbligatoria](App-properties#validazione).
 
    
