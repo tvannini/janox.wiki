@@ -25,9 +25,9 @@
  - ![Menus](/tvannini/jxob/blob/master/interface_imgs/menu.bmp)
    [Menu](App-menus)
  - ![Databases](/tvannini/jxob/blob/master/interface_imgs/db.bmp)
-   [repository dei server e dei database](App-databases)
+   [Server e database](App-databases)
  - ![Tables](/tvannini/jxob/blob/master/interface_imgs/tables.bmp)
-   [repository delle tabelle](App-tables)
+   [Tabelle](App-tables)
 
 # 
 
