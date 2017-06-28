@@ -28,7 +28,7 @@
    [Server e database](App-databases)
  - ![Tables](/tvannini/jxob/blob/master/interface_imgs/tables.bmp)
    [Tabelle](App-tables)
- * ![Prgs](/tvannini/jxob/blob/master/interface_imgs/prgs.bmp)
+ - ![Prgs](/tvannini/jxob/blob/master/interface_imgs/prgs.bmp)
    [Programmi](App-programs)
 
 # 
