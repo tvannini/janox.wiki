@@ -1,9 +1,9 @@
 Variabili di applicazione
 -------------------------
 
-Selezionando dal menu ad albero del progetto la pagina 
+Selezionando dal menu ad albero del progetto la pagina
 
- - ![App](/tvannini/jxob/blob/master/interface_imgs/app.bmp) 
+ - ![App](/tvannini/jxob/blob/master/interface_imgs/app.bmp)
    Application
     - ![Variables](/tvannini/jxob/blob/master/interface_imgs/variables.bmp)
       Variables
@@ -21,7 +21,9 @@ argomento delle funzioni di valore, come
 [o2val()](http://www.janox.it/doc/reference/o2val.html),
 [o2zero()](http://www.janox.it/doc/reference/o2zero.html), ecc...
 
-Le variabili di applicazione equivalgono allo scope `$_SESSION` di PHP.
+Le variabili di applicazione equivalgono allo *scope* `$_SESSION` di
+PHP, quindi mantengono il proprio valore attraverso le varie interazioni
+dell'utente, all'interno di un contesto di sessione.
 
 Per ogni variabile di applicazione definire:
 
@@ -36,4 +38,3 @@ Per ogni variabile di applicazione definire:
    È il nome logico, o *alias*, di un modello di dati definito nel
    [repository dei modelli di dati](App-data-models). Premere F5 per
    selezionarlo dall'elenco.
-
