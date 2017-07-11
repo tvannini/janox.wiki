@@ -1,10 +1,9 @@
 Modelli di dati
 ---------------
 
-Selezionando dal menu ad albero del progetto la pagina 
+Selezionando dal menu ad albero del progetto la pagina
 
- - ![App](/tvannini/jxob/blob/master/interface_imgs/app.bmp) 
-   Application
+ - ![App](/tvannini/jxob/blob/master/interface_imgs/app.bmp) Application
     - ![Models](/tvannini/jxob/blob/master/interface_imgs/datatypes.bmp)
       Data models
 
@@ -16,11 +15,10 @@ I modelli di dati permettono di associare delle definizioni di dati ad
 un *nome logico* ("alias").
 
 I modelli definiti, tramite il *nome logico*, saranno utilizzabili per
-la definizione di [variabili di
-applicazione](Variabili-di-applicazione), [variabili di
-programma](Variabili-di-programma), [campi](App-tables) di tabella e in
-ogni altro caso in cui sia richiesto un formato per i dati in
-input/output (vedi, ad esempio, la funzione
+la definizione di [variabili di applicazione](App-variables), [variabili
+di programma](Prg-variables), [campi](App-tables) di tabella e in ogni
+altro caso in cui sia richiesto un formato per i dati in input/output
+(vedi, ad esempio, la funzione
 [o2format()](http://www.janox.it/doc/reference/o2format.html)).
 
 I modelli di dati definiscono i formati sia verso SQL che verso i
@@ -87,4 +85,3 @@ I parametri configurabili per ogni modello di dati sono:
    la funzionalità di [zoom](Zoom). All'attivazione dello [zoom](Zoom)
    verrà richiamato il *programma di selezione* e il valore del campo
    verrà passato come primo parametro.
-
