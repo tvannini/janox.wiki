@@ -40,12 +40,12 @@ discontinuità rispetto alle sintassi in uso, ma anche con questo limite
 
 Ecco alcuni esempi:
 
- - Adesso l'F10, il cross reference, è presente praticamente su tutti
+ - Adesso l'`F10`, il *cross reference*, è presente praticamente su tutti
    gli elementi, sia dei vari repository che di programma. In pratica
    sono state cablate tutte le ricerche (applicabili ad elementi)
-   presenti nelle funzionalità dell'Inspector.
+   presenti nelle funzionalità dell'*Inspector*.
 
-   Dalla lista di result dell'F10 è possibile eseguire il "jump"
+   Dalla lista di result dell'`F10` è possibile eseguire il *jump*
    automatico direttamente all'elemento selezionato, mentre la finestra
    di result resta disponibile.
 
@@ -74,41 +74,42 @@ Ecco alcuni esempi:
 
  - L'interfaccia per il passaggio dei parametri è stata ridisegnata in
    forma di grid precompilata: i parametri intermedi devono ancora
-   essere passati a NULL (o a default), ma, a questo scopo, è stata
+   essere passati a `NULL` (o a default), ma, a questo scopo, è stata
    introdotta una funzionalità di supporto.
 
 
- - L'F5 dagli script adesso ha un nuovo tab, con l'elenco delle funzioni
+ - L'`F5` dagli script adesso ha un nuovo tab, con l'elenco delle funzioni
    Janox e la relativa documentazione integrata. Quando sarà
    perfezionata questa funzionalità sostituirà i due tab relativi e alle
-   view e all'app.
+   *view* e all'*application*.
 
 
  - Abbiamo riscritto l'editor dei menu di applicazione: adesso dovrebbe
    essere più utilizzabile e, in particolare, dovrebbero essere risolti i 
-   problemi di spostamento con drag&drop.
+   problemi di spostamento con *drag&drop*.
 
 
  - Abbiamo modificato il look delle istruzioni nelle azioni, rendendo le
-   descrizioni più compatte, cercando di valorizzare il "colpo
-   d'occhio". In particolare vedrete il look della *execute-action*,
+   descrizioni più compatte, cercando di valorizzare il *colpo
+   d'occhio*. In particolare vedrete il look della *execute-action*,
    estremamente semplificato.
 
 
- - Corrette le funzionalità relative alla creazione di un nuovo progetto.
+ - Abbiamo corretto le funzionalità relative alla creazione di un nuovo 
+   progetto.
 
 
  - Adesso tutti i file di sviluppo vengono creati sotto le cartelle
-   "__source__" e non ci saranno più CDS sparsi per le cartelle
-   dell'applicazione. Quindi cancellando le cartelle "__source__" sarete
+   `__source__` e non ci saranno più `.CDS` sparsi per le cartelle
+   dell'applicazione. Quindi cancellando le cartelle `__source__` sarete
    sicuri di cancellare tutti i file aggiunti dall'interfaccia di
    sviluppo.
 
 
- - Il nuovo JXOB, la prima volta, in assenza del proprio jxob.ini, legge
-   i parametri dall'o2generator.ini. I parametri, vecchi e nuovi,
-   saranno editabili dall'interfaccia di "Edit Settings" (ridisegnata) e
-   verranno salvati in jxob.ini (vedi [sopra](#prima-esecuzione-di-jxob))
+ - Il nuovo JXOB, la prima volta, in assenza del proprio `jxob.ini`, legge
+   i parametri da `o2generator.ini`. I parametri, vecchi e nuovi,
+   saranno editabili dall'interfaccia di *Edit Settings* (ridisegnata) e
+   verranno salvati in `jxob.ini` (vedi [sopra](#prima-esecuzione-di-jxob))
 
 
  - Pur partendo dallo stesso sorgente applicativo del vecchio Generator,
