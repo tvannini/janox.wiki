@@ -10,7 +10,7 @@ disponibili [qui](/tvannini/JXOB).
 
 > Attenzione: se hai progetti sviluppati in Janox con versioni precedenti
 > alla 2.3.00, allora potrebbe interessarti la documentazione relativa
-> alla [migrazione da o2Generato a JXOB](o2generator).
+> alla [migrazione da o2Generator a JXOB](Migrazione-generator).
 
 JXOB è un eseguibile Windows, ma su piattaforme Linux può essere
 eseguito tramite Wine, con piene funzionalità.
