@@ -40,10 +40,10 @@ discontinuità rispetto alle sintassi in uso, ma anche con questo limite
 
 Ecco alcuni esempi:
 
- - Adesso l'`F10`, il *cross reference*, è presente praticamente su tutti
-   gli elementi, sia dei vari repository che di programma. In pratica
-   sono state cablate tutte le ricerche (applicabili ad elementi)
-   presenti nelle funzionalità dell'*Inspector*.
+ - Adesso l'`F10`, il *cross reference*, è presente praticamente su
+   tutti gli elementi, sia dei vari repository che di programma. In
+   pratica sono state cablate tutte le ricerche (applicabili ad
+   elementi) presenti nelle funzionalità dell'*Inspector*.
 
    Dalla lista di result dell'`F10` è possibile eseguire il *jump*
    automatico direttamente all'elemento selezionato, mentre la finestra
@@ -51,23 +51,22 @@ Ecco alcuni esempi:
 
 
  - L'editor GUI è stato completamente reingegnerizzato: il modello open
-   MDI è stato abbandonato in favore di un'unica form, più compatta e 
+   MDI è stato abbandonato in favore di un'unica form, più compatta e
    gestibile.
 
-   L'editor GUI è stato corredato di nuove funzioni per la
-   selezione e il rintracciamento dei controlli, in particolare un
-   elenco per controlli (tree di struttura) ed uno per campo/variabile
-   collegato.
+   L'editor GUI è stato corredato di nuove funzioni per la selezione e
+   il rintracciamento dei controlli, in particolare un elenco per
+   controlli (tree di struttura) ed uno per campo/variabile collegato.
 
 
- - In molti casi le interfacce mostravano elementi fuori contesto. 
-   Abbiamo cercato di rendere ogni interfaccia coerente con il
-   contesto corrente, in modo da eliminare le potenziali "azioni
-   sbagliate" dello sviluppatore.
+ - In alcuni casi le interfacce mostravano elementi fuori contesto.
+   Abbiamo cercato di rendere ogni interfaccia coerente con il contesto
+   corrente, in modo da eliminare le potenziali "azioni sbagliate" dello
+   sviluppatore.
 
 
- - Similmente alle interfacce abbiamo cercato di rendere coerenti anche i
-   contesti di menu (quelli di edit, quelli di check, ecc...). Adesso
+ - Similmente alle interfacce abbiamo cercato di rendere coerenti anche
+   i contesti di menu (quelli di edit, quelli di check, ecc...). Adesso
    dovrebbero essere abilitate solo le funzioni coerenti con le varie
    situazioni ed ogni funzionalità esposta dovrebbe essere operativa.
 
@@ -78,15 +77,15 @@ Ecco alcuni esempi:
    introdotta una funzionalità di supporto.
 
 
- - L'`F5` dagli script adesso ha un nuovo tab, con l'elenco delle funzioni
-   Janox e la relativa documentazione integrata. Quando sarà
+ - L'`F5` dagli script adesso ha un nuovo tab, con l'elenco delle
+   funzioni Janox e la relativa documentazione integrata. Quando sarà
    perfezionata questa funzionalità sostituirà i due tab relativi e alle
    *view* e all'*application*.
 
 
  - Abbiamo riscritto l'editor dei menu di applicazione: adesso dovrebbe
-   essere più utilizzabile e, in particolare, dovrebbero essere risolti i 
-   problemi di spostamento con *drag&drop*.
+   essere più utilizzabile e, in particolare, dovrebbero essere risolti
+   i problemi di spostamento con *drag&drop*.
 
 
  - Abbiamo modificato il look delle istruzioni nelle azioni, rendendo le
@@ -95,7 +94,7 @@ Ecco alcuni esempi:
    estremamente semplificato.
 
 
- - Abbiamo corretto le funzionalità relative alla creazione di un nuovo 
+ - Abbiamo corretto le funzionalità relative alla creazione di un nuovo
    progetto.
 
 
@@ -106,14 +105,14 @@ Ecco alcuni esempi:
    sviluppo.
 
 
- - Il nuovo JXOB, la prima volta, in assenza del proprio `jxob.ini`, legge
-   i parametri da `o2generator.ini`. I parametri, vecchi e nuovi,
+ - Il nuovo JXOB, la prima volta, in assenza del proprio `jxob.ini`,
+   legge i parametri da `o2generator.ini`. I parametri, vecchi e nuovi,
    saranno editabili dall'interfaccia di *Edit Settings* (ridisegnata) e
-   verranno salvati in `jxob.ini` (vedi [sopra](#prima-esecuzione-di-jxob))
+   verranno salvati in `jxob.ini` (vedi
+   [sopra](#prima-esecuzione-di-jxob))
 
 
  - Pur partendo dallo stesso sorgente applicativo del vecchio Generator,
    nel nuovo JXOB sono stati apportati numerosi *bug-fixes*.
 
 Comincia ad usare il nuovo [Janox Open Builder](JXOB) adesso!
-
