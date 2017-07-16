@@ -35,8 +35,10 @@ JXOB.
 
 Modifiche e correzioni sono state necessariamente limitate al
 miglioramento delle funzionalità esistenti, senza introdurre
-discontinuità rispetto alle sintassi in uso, ma anche con questo limite
-è stato possibile ottenere alcune buone cose.
+discontinuità rispetto alle sintassi in uso, in modo da poter 
+garantire per la release 2.3.00 un periodo di utilizzo parallelo
+e interscambiabile delle due interfacce di sviluppo. Ma, anche 
+con questo limite, è stato possibile ottenere alcune buone cose.
 
 Ecco alcuni esempi:
 
