@@ -12,6 +12,6 @@ Per abilitare uno sviluppatore con il proprio alias vedi la documentazione relat
 Una volta identificato o creato il *developer* da utilizzare, sarà possibile utilizzarlo per eseguire il login, sia a [runtime](Login) sia in [Janox Open Builder](JXOB#login).
 
 
-![Unchecked](img/jxob/cvs_unchecked.png)
-![Checked by me](img/jxob/cvs_byme.png)
-![Checked by other](img/jxob/cvs_byother.png)
+![Unchecked](img/jxob/cvs-unchecked.png)
+![Checked by me](img/jxob/cvs-byme.png)
+![Checked by other](img/jxob/cvs-byother.png)
