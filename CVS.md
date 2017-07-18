@@ -10,3 +10,8 @@ Ogni sviluppatore in Janox è indicato da un alias, detto *developer*. Ogni deve
 Per abilitare uno sviluppatore con il proprio alias vedi la documentazione relativa all'[accesso di sviluppo](Login#accesso-di-sviluppo).
 
 Una volta identificato o creato il *developer* da utilizzare, sarà possibile utilizzarlo per eseguire il login, sia a [runtime](Login) sia in [Janox Open Builder](JXOB#login).
+
+
+![Unchecked](img/jxob/cvs_unchecked.png)
+![Checked by me](img/jxob/cvs_byme.png)
+![Checked by other](img/jxob/cvs_byother.png)
