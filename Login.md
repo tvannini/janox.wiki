@@ -84,7 +84,7 @@ Le tre modalità di accesso sono:
    questa sintassi:
 
    ```php
-   o2def:developer("developer", "key");
+   o2def::developer("developer", "key");
    ```
 
    dove `developer` è il nome del nuovo sviluppatore e `key` è la
