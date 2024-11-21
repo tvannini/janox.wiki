@@ -12,7 +12,7 @@ wget --no-check-certificate 'https://docs.google.com/uc?export=download&id=1_cJY
 ```
 
 > [!NOTE]
-> Questa versione di PrintRepToPDF (2.9a) non è la più recente disponibile, ma si consiglia di fare comunque riferimento a questa versione, perché, al momento, è l'unica che consente la corretta renderizzazione dei caratteri italiani (accentati) e di altri caratteri non ASCII (euro) per encoding 1252.  
+> Questa versione di PrintRepToPDF (2.9a) non è la più recente disponibile, ma si consiglia di fare comunque riferimento a questa versione, perché, al momento, è l'unica che consente la corretta renderizzazione dei caratteri italiani (accentati) e di altri caratteri non ASCII (euro) per encoding Win1252.  
 Questa versione di PrintRepToPDF è compilata a 32 bit, quindi sarà necessario garantire il supporto per tali esecuzioni.
 
 
@@ -59,7 +59,7 @@ per impostare i diritti di lettura ed esecuzione per tutti (sconsigliato per amb
 
 ### Link di PrintRepToPDF alla configurazione locale
 
-A questo punto è necessario creare alcuni link simbolici, per rendere disponibile al contesto le configurazioni presenti nella cartella del PrintRepToPDF:
+È necessario creare alcuni link simbolici, per rendere disponibile al contesto le configurazioni presenti nella cartella del PrintRepToPDF:
 
 ```
   ln -s /user/lib/repman/dbxconnections /usr/local/etc/dbxconnections.conf

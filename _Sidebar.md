@@ -32,6 +32,11 @@
  - ![Prgs](/tvannini/jxob/blob/master/interface_imgs/prgs.bmp)
    [Programmi](App-programs)
 
+#
+
+Report Manager
+ - [Installazione di PrintRepToPDF su Linux](PrintRepToPDF)   
+
 # 
 
  - [Cartella di runtime](JXRNT-struttura)
