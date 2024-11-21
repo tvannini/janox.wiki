@@ -3,15 +3,15 @@ Benvenuto in Janox wiki
 
 ![Janox](http://www.janox.it/images/j.png)
 
-Qui potrai trovare documentazioni, informazioni ed articoli su 
+Qui potrai trovare documentazioni, informazioni ed articoli su
 funzionalità specifiche di Janox.
 
 Se sei nuovo in Janox puoi iniziare dalla documentazione relativa
 all'[installazione](Installazione) oppure da [come eseguire
 l'applicazione Demo](Demo).
 
-Se invece stai cercando informazioni sulle attività, i servizi o 
-la community Janox, allora visita il nostro sito 
+Se invece stai cercando informazioni sulle attività, i servizi o
+la community Janox, allora visita il nostro sito
 [www.janox.it](http://www.janox.it).
 
 #
@@ -44,12 +44,15 @@ la community Janox, allora visita il nostro sito
       [Tabelle](App-tables)
     * ![Prgs](/tvannini/jxob/blob/master/interface_imgs/prgs.bmp)
       [Programmi](App-programs)
+ - Report Manager
+    * [Installazione di PrintRepToPDF su Linux](PrintRepToPDF)
+
 
 ### Appendici
 
- - [Cartella di runtime](JXRNT-struttura) Struttura e contenuti della 
+ - [Cartella di runtime](JXRNT-struttura) Struttura e contenuti della
    cartella di runtime Janox `jxrnt`
- - [Cartella applicazione](app-struttura) Struttura e contenuti della 
+ - [Cartella applicazione](app-struttura) Struttura e contenuti della
    cartella di applicazione Janox
  - [Functions reference](http://www.janox.it/doc/reference/index.html)
    Documentazione e sintassi delle funzioni utilizzabili negli script
