@@ -1,12 +1,7 @@
 Installazione di PrintRepToPDF su Linux
 ---------------------------------------
 
-PrintRepToPDF è il programma utilizzato per produrre le stampe Janox create su template di [ReportManager](https://reportman.sourcefo### Test manuale di report manager
-
-  "/mnt/data/ekovision01/erp/reporter/printreptopdf.sh" -q -pdf
-  "/mnt/data/ekovision01/erp/users\root\tmp\tmpfqirfic1dfk80942h77gppa2l4\srcD7A8.tmp"
-  "/mnt/data/ekovision01/erp/root\tmp\tmpfqirfic1dfk80942h77gppa2l4\file_output.pdf"
-rge.io/index.html).
+PrintRepToPDF è il programma utilizzato per produrre le stampe Janox create su template di [ReportManager](https://reportman.sourceforge.io/index.html).
 
 Scaricare il pacchetto di PrintRepToPDF per Linux da qui: [PrintRepToPDF Linux](https://drive.google.com/file/d/1_cJYkuTIHFXf09KwNqcx7iEbc2yqdBXi).
 
