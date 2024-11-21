@@ -5,7 +5,8 @@ PrintRepToPDF è il programma utilizzato per produrre le stampe Janox
 create su template di
 [ReportManager](https://reportman.sourceforge.io/index.html).
 
-Scaricare il pacchetto di PrintRepToPDF per Linux da qui: [PrintRepToPDF
+Scaricare il pacchetto di PrintRepToPDF per Linux da 
+[qui](https://drive.google.com/file/d/1_cJYkuTIHFXf09KwNqcx7iEbc2yqdBXi).
 
 
 Oppure dal terminale:
