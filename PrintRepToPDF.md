@@ -11,7 +11,7 @@ Scaricare il pacchetto di PrintRepToPDF per Linux da qui: [PrintRepToPDF
 Oppure dal terminale:
 
 ```
-wget --no-check-certificate
+wget --no-check-certificate 'https://docs.google.com/uc?export=download&id=1_cJYkuTIHFXf09KwNqcx7iEbc2yqdBXi' -O printreptopdf.zip
 
 ```
 
@@ -80,8 +80,8 @@ contesto le configurazioni presenti nella cartella del PrintRepToPDF:
 
 ```
 ln -s /user/lib/repman/dbxconnections /usr/local/etc/dbxconnections.conf
-  ln -s /user/lib/repman/dbxdrivers /usr/local/etc/dbxdrivers.conf ln -s 
-  /user/lib/repman/libmidas.so.1 /usr/local/etc/
+ln -s /user/lib/repman/dbxdrivers /usr/local/etc/dbxdrivers.conf 
+ln -s /user/lib/repman/libmidas.so.1 /usr/local/etc/
 ```
 
 
@@ -100,8 +100,12 @@ locale -a
 La risposta dovrebbe essere del tipo:
 
 ```
-C C.UTF-8 POSIX en_US.utf8 it_IT.utf8 it_IT.iso885915@euro <---
-  Verificare che sia presente
+C 
+C.UTF-8 
+POSIX 
+en_US.utf8 
+it_IT.utf8 
+it_IT.iso885915@euro   <--- Verificare che sia presente
 ```
 
 Nel caso non compaia il set di cui sopra, editare il file
@@ -127,30 +131,41 @@ path ed encoding.
 Il file `printreptopdf.sh` che trovate nel pacchetto ha questa forma:
 
 ```
-# Use this env.variables to override language locale, if needed export
-KYLIX_DEFINEDENVLOCALES=Yes export KYLIX_THOUSAND_SEPARATOR=. export
-KYLIX_DECIMAL_SEPARATOR=, export KYLIX_DATE_SEPARATOR=/ export
-KYLIX_TIME_SEPARATOR=: export KYLIX_DATE_FORMAT=dd/mm/yy
+# Use this env.variables to override language locale, if needed
+export KYLIX_DEFINEDENVLOCALES=Yes
+export KYLIX_THOUSAND_SEPARATOR=.
+export KYLIX_DECIMAL_SEPARATOR=,
+export KYLIX_DATE_SEPARATOR=/
+export KYLIX_TIME_SEPARATOR=:
+export KYLIX_DATE_FORMAT=dd/mm/yy
 
 # ------------------------------ JANOX ------------------------------
-# IMPORTANT to correctly render not-ASCII characters from Win1252
-# encoding export LANG=it_IT.iso885915@euro export LANGUAGE= export
-LC_CTYPE=it_IT.iso885915@euro
+# IMPORTANT to correctly render not-ASCII characters from Win1252 
+# encoding
+export LANG=it_IT.iso885915@euro
+export LANGUAGE=
+export LC_CTYPE=it_IT.iso885915@euro
 # That is to enable a bugfix, use it only if print does not work, else
-# use your LC_CTYPE setting export LC_NUMERIC=en_US.utf8 export
-LC_TIME=it_IT.iso885915@euro export LC_COLLATE=it_IT.iso885915@euro
-export LC_MONETARY=it_IT.iso885915@euro export
-LC_MESSAGES=it_IT.iso885915@euro export LC_PAPER=it_IT.iso885915@euro
-export LC_NAME=it_IT.iso885915@euro export
-LC_ADDRESS=it_IT.iso885915@euro export LC_TELEPHONE=it_IT.iso885915@euro 
-export LC_MEASUREMENT=it_IT.iso885915@euro export
-LC_IDENTIFICATION=it_IT.iso885915@euro export LC_ALL=
+# use your LC_CTYPE setting
+export LC_NUMERIC=en_US.utf8
+export LC_TIME=it_IT.iso885915@euro
+export LC_COLLATE=it_IT.iso885915@euro
+export LC_MONETARY=it_IT.iso885915@euro
+export LC_MESSAGES=it_IT.iso885915@euro
+export LC_PAPER=it_IT.iso885915@euro
+export LC_NAME=it_IT.iso885915@euro
+export LC_ADDRESS=it_IT.iso885915@euro
+export LC_TELEPHONE=it_IT.iso885915@euro
+export LC_MEASUREMENT=it_IT.iso885915@euro
+export LC_IDENTIFICATION=it_IT.iso885915@euro
+export LC_ALL=
 
 export LD_LIBRARY_PATH=:$PWD:$(dirname -- $0):$LD_LIBRARY_PATH
 # If Web Server user is a session user (desktop, SSH, etc...), then
 # ensure to have the correct HOME env variable set for running user
 # unremming next line:
-#export HOME=/home/$(whoami) umask 000
+#export HOME=/home/$(whoami)
+umask 000
 # If printreptopdf.sh is in the bin folder, else change path
 $(dirname -- $0)/printreptopdf $*
 ```
@@ -178,5 +193,5 @@ comando:
 /user/lib/repman/printreptopdf.sh
 ```
 
-e verificndo che non siano presenti errori nell'output prodotto.
+verificando che non siano presenti errori nell'output prodotto.
 
